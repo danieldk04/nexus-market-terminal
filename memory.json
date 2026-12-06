@@ -595,6 +595,13 @@
   },
   "portfolio_history": [
     {
+      "date": "2026-12-06",
+      "degiro": 17274.67,
+      "tr": 13887.54,
+      "nexus": 6500.98,
+      "bux": 2568.29
+    },
+    {
       "date": "2026-12-05",
       "degiro": 17274.67,
       "tr": 13351.78,
@@ -1974,28 +1981,28 @@
     }
   ],
   "last_news": [
-    "SoftBank Group (SFTBY): $ 9,55 \u00b7 4 dec 22:00",
+    "GXLM: $ 15,71 \u00b7 4 dec 21:40",
+    "Hoe Warren Buffett de beurs klopte in zeven stappen",
     "AI-bedrijf Anthropic daalt verder op beurs, nu onder introductieprijs",
     "Koers AI-bedrijf Anthropic meteen door het dak: aandeel opent 34 procent hoger",
-    "AI-onrust biedt vooral kansen voor deze aandelen",
-    "Shin-Etsu Chemical (SHECY): $ 19,18 \u00b7 3 dec 21:58",
     "Beleggers staan in de rij voor Anthropic ondanks twijfels over AI",
     "De Nederlandse beurs doet het dit jaar tot nu toe het beste in Europa. Blijft dat zo?",
-    "Anthropic gaat vandaag naar de beurs en mikt op recordbedrag: moet ik aandelen kopen?"
+    "Anthropic gaat vandaag naar de beurs en mikt op recordbedrag: moet ik aandelen kopen?",
+    "SoftBank Group (SFTBY): $ 9,55 \u00b7 4 dec 22:00"
   ],
   "tr_summary": {
-    "total": 13351.78,
-    "total_pl_pct": -15.14,
+    "total": 13887.54,
+    "total_pl_pct": -11.74,
     "total_invested": 15734.82,
     "interest_total": 0.0,
     "positions": [
       {
         "name": "Bitcoin",
-        "value": 5224.39,
-        "price": 39361.5898,
-        "pl_pct": -34.88,
-        "pl_eur": -2797.84,
-        "weight": 39.1
+        "value": 5760.15,
+        "price": 43398.1289,
+        "pl_pct": -28.2,
+        "pl_eur": -2262.08,
+        "weight": 41.5
       },
       {
         "name": "TDIV (Dev Div Leaders)",
@@ -2003,7 +2010,7 @@
         "price": 56.91,
         "pl_pct": 6.25,
         "pl_eur": 172.46,
-        "weight": 22.0
+        "weight": 21.1
       },
       {
         "name": "VWCE (All-World Acc)",
@@ -2011,7 +2018,7 @@
         "price": 168.96,
         "pl_pct": 4.79,
         "pl_eur": 119.02,
-        "weight": 19.5
+        "weight": 18.8
       },
       {
         "name": "CSP1 (S&P 500 EUR)",
@@ -2019,7 +2026,7 @@
         "price": 135.1092,
         "pl_pct": 5.67,
         "pl_eur": 128.46,
-        "weight": 17.9
+        "weight": 17.2
       },
       {
         "name": "VHYL (High Div Yield)",
@@ -2027,11 +2034,11 @@
         "price": 84.484,
         "pl_pct": -2.57,
         "pl_eur": -5.13,
-        "weight": 1.5
+        "weight": 1.4
       }
     ]
   },
-  "dashboard_updated": "2026-12-05T16:21:12.625723+00:00",
+  "dashboard_updated": "2026-12-06T16:21:34.476909+00:00",
   "degiro_summary": {
     "total": 17274.67,
     "total_pl_pct": 40.54,
@@ -2086,19 +2093,19 @@
   "news_summary": [
     {
       "theme": "Anthropic beursgang: volatiliteit",
-      "summary": "Het AI-bedrijf Anthropic ging vandaag naar de beurs met een recordbedrag, opende 34% hoger maar daalde vervolgens hard op de dag erop en zakt nu onder de introductieprijs. Dit illustreert de huidige speculatieve overgeving rond AI-aandelen en het risico op snelle correcties na hype-gedreven stijgingen."
+      "summary": "AI-bedrijf Anthropic ging vandaag naar de beurs met recordbedrag, opende 34% hoger maar daalde hard de dag erna. Deze extreme volatiliteit toont beleggersenthousiasme voor AI, maar ook risico's van oververwachting die je ETF-posities (vooral tech-exposure) kunnen be\u00efnvloeden."
     },
     {
       "theme": "Tech-sector onder druk",
-      "summary": "Amerikaanse techaandelen en de Nasdaq dalen flink (5% omlaag), met Nvidia hard onderuit na een spionnen-affaire rondom de CEO en AMD intraday meer dan 13% zakken. Voor beleggers met Tech-exposure in ETFs (S&P500, World) en chipmaker-aandelen betekent dit aanzienlijke verliezen vandaag."
+      "summary": "Amerikaanse techaandelen (Nasdaq -5%) krijgen flinke klappen, met name Nvidia (-13%) na spionnen-affaire van CEO en AMD omlaag. Dit raakt direct je S&P500 en World ETF exposure, waar tech een groot gewicht heeft."
     },
     {
       "theme": "Nederlandse beurs outperformt Europa",
-      "summary": "De Nederlandse AEX-index doet het dit jaar tot nu toe het beste van alle Europese beurzen, ondanks geopolitieke spanningen en oorlogen die beleggers zou mogen afschrikken. Dit suggereert selectieve sterkte in Nederlandse fondsen ondanks macro-onzekerheden."
+      "summary": "De Nederlandse beurs (AEX) doet dit jaar tot nu toe het beste in Europa, wat aangeeft dat selectieve geografische spreiding voordelen biedt. Dit is positief voor beleggers met AEX-exposure tegen de bredere Europese marktachterstand."
     },
     {
-      "theme": "AI-kansen buiten hoofdrolspelers",
-      "summary": "Terwijl AI-speculanten takelen en grote techbedrijven onder druk staan, spreken analisten van AI-gerelateerde kansen voor andere aandelen. Dit wijst op een verschuiving van brede Tech-exposure naar selectievere AI-profiteurs buiten de bekende megacaps."
+      "theme": "Markt-resilience ondanks onzekerheden",
+      "summary": "Ondanks oorlogen en turbulentie blijven beleggers aandelen kopen en staat de markt in de rij voor nieuwe IPO's, maar tech-dalingen suggereren selectieve risico-aversie. Dit duidt op een bifurcatie waar groei-aandelen hard geraakt worden terwijl sentiment over AI-kansen blijft."
     }
   ],
   "bux_summary": {
@@ -3437,7 +3444,7 @@
     },
     {
       "date": "2026-12",
-      "value": 33194.74
+      "value": 33730.5
     }
   ],
   "first_buy_dates_by_isin": {
