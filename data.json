@@ -7675,17 +7675,17 @@
     },
     "filings_at": "2026-12-04T23:41:59.985271+00:00",
     "earnings": {
-        "generated_at": "2026-12-04T23:43:14.998093+00:00",
+        "generated_at": "2026-12-07T17:28:21.752279+00:00",
         "horizon_days": 75,
         "stats": {
             "tracked": 70,
-            "upcoming_7d": 3,
+            "upcoming_7d": 4,
             "upcoming_30d": 6,
-            "reported": 53,
-            "beats": 43,
-            "misses": 10,
+            "reported": 46,
+            "beats": 37,
+            "misses": 9,
             "inline": 0,
-            "avg_surprise": 13.0
+            "avg_surprise": 14.8
         },
         "calendar": [
             {
@@ -7695,38 +7695,31 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 317.18,
+                "price": 309.88,
                 "currency": "USD",
-                "market_cap": 1514099965952.0,
+                "market_cap": 1479252508672.0,
                 "beat_rate": 100,
                 "avg_surprise": 26.2,
                 "next_date": "2026-12-09",
-                "days_until": 5,
+                "days_until": 2,
                 "date_estimate": false,
                 "eps_estimate": 3.828,
                 "rev_estimate": 34892389970.0,
                 "last": {
-                    "date": "2026-06-03",
-                    "eps_actual": 2.44,
-                    "eps_estimate": 2.4,
-                    "surprise_pct": 1.7,
+                    "date": "2026-09-02",
+                    "eps_actual": 3.32,
+                    "eps_estimate": 3.24,
+                    "surprise_pct": 2.5,
                     "is_report_date": true,
-                    "days_ago": 184,
-                    "eps_yoy": 54.4,
+                    "days_ago": 96,
+                    "eps_yoy": 96.4,
                     "revenue": null,
                     "revenue_yoy": null,
                     "reaction_pct": null,
-                    "verdict": "INLINE",
-                    "summary": "Eps in lijn (+1.7%)"
+                    "verdict": "BEAT",
+                    "summary": "Eps +2.5% boven verwachting"
                 },
                 "history": [
-                    {
-                        "date": "2024-09-05",
-                        "eps_actual": 1.24,
-                        "eps_estimate": 1.21,
-                        "surprise_pct": 2.8,
-                        "is_report_date": true
-                    },
                     {
                         "date": "2024-12-12",
                         "eps_actual": 1.42,
@@ -7775,6 +7768,13 @@
                         "eps_estimate": 2.4,
                         "surprise_pct": 1.7,
                         "is_report_date": true
+                    },
+                    {
+                        "date": "2026-09-02",
+                        "eps_actual": 3.32,
+                        "eps_estimate": 3.24,
+                        "surprise_pct": 2.5,
+                        "is_report_date": true
                     }
                 ]
             },
@@ -7785,23 +7785,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 218.6,
+                "price": 217.51,
                 "currency": "USD",
-                "market_cap": 85079121920.0,
+                "market_cap": 84654891008.0,
                 "beat_rate": 100,
                 "avg_surprise": 11.0,
                 "next_date": "2026-12-09",
-                "days_until": 5,
+                "days_until": 2,
                 "date_estimate": false,
                 "eps_estimate": 6.329,
-                "rev_estimate": 6830578620.0,
+                "rev_estimate": 6828054380.0,
                 "last": {
                     "date": "2026-09-10",
                     "eps_actual": 6.13,
                     "eps_estimate": 6.09,
                     "surprise_pct": 71.0,
                     "is_report_date": true,
-                    "days_ago": 85,
+                    "days_ago": 88,
                     "eps_yoy": 15.4,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -7875,23 +7875,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 1105.04,
+                "price": 1107.87,
                 "currency": "USD",
-                "market_cap": 489675653120.0,
-                "beat_rate": 75,
-                "avg_surprise": 29.4,
+                "market_cap": 490929717248.0,
+                "beat_rate": 88,
+                "avg_surprise": 42.6,
                 "next_date": "2026-12-10",
-                "days_until": 6,
+                "days_until": 3,
                 "date_estimate": false,
                 "eps_estimate": 4.912,
-                "rev_estimate": 74809121540.0,
+                "rev_estimate": 74846942970.0,
                 "last": {
                     "date": "2026-09-24",
                     "eps_actual": 6.75,
                     "eps_estimate": 6.53,
                     "surprise_pct": 3.4,
                     "is_report_date": true,
-                    "days_ago": 71,
+                    "days_ago": 74,
                     "eps_yoy": 15.0,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -7931,22 +7931,22 @@
                     {
                         "date": "2025-12-11",
                         "eps_actual": 4.5,
-                        "eps_estimate": 4.27,
-                        "surprise_pct": 5.5,
+                        "eps_estimate": 4.28,
+                        "surprise_pct": 5.3,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-03-05",
                         "eps_actual": 4.58,
-                        "eps_estimate": 4.55,
-                        "surprise_pct": 71.0,
+                        "eps_estimate": 4.54,
+                        "surprise_pct": 78.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-05-28",
                         "eps_actual": 4.93,
-                        "eps_estimate": 4.97,
-                        "surprise_pct": -85.0,
+                        "eps_estimate": 4.92,
+                        "surprise_pct": 14.0,
                         "is_report_date": true
                     },
                     {
@@ -7965,13 +7965,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 97.52,
+                "price": 92.95,
                 "currency": "USD",
-                "market_cap": 304038871040.0,
+                "market_cap": 289790951424.0,
                 "beat_rate": 62,
                 "avg_surprise": -26.1,
                 "next_date": "2026-12-14",
-                "days_until": 10,
+                "days_until": 7,
                 "date_estimate": false,
                 "eps_estimate": 1.89,
                 "rev_estimate": 21325430780.0,
@@ -7981,7 +7981,7 @@
                     "eps_estimate": 1.74,
                     "surprise_pct": 10.4,
                     "is_report_date": true,
-                    "days_ago": 85,
+                    "days_ago": 88,
                     "eps_yoy": 30.6,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -8056,13 +8056,13 @@
                     "bot",
                     "kandidaat"
                 ],
-                "price": 336.23,
+                "price": 329.71,
                 "currency": "USD",
-                "market_cap": 18727798784.0,
+                "market_cap": 18370764800.0,
                 "beat_rate": 75,
                 "avg_surprise": 9.0,
                 "next_date": "2026-12-15",
-                "days_until": 11,
+                "days_until": 8,
                 "date_estimate": false,
                 "eps_estimate": 3.455,
                 "rev_estimate": 828750000.0,
@@ -8072,7 +8072,7 @@
                     "eps_estimate": 3.09,
                     "surprise_pct": 5.0,
                     "is_report_date": true,
-                    "days_ago": 107,
+                    "days_ago": 110,
                     "eps_yoy": 19.0,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -8146,13 +8146,13 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 222.38,
+                "price": 220.6,
                 "currency": "USD",
-                "market_cap": 88301559808.0,
+                "market_cap": 87594770432.0,
                 "beat_rate": 100,
-                "avg_surprise": 31.5,
+                "avg_surprise": 30.3,
                 "next_date": "2026-12-17",
-                "days_until": 13,
+                "days_until": 10,
                 "date_estimate": false,
                 "eps_estimate": 1.363,
                 "rev_estimate": 3028590620.0,
@@ -8162,7 +8162,7 @@
                     "eps_estimate": 1.36,
                     "surprise_pct": 23.0,
                     "is_report_date": true,
-                    "days_ago": 72,
+                    "days_ago": 75,
                     "eps_yoy": 13.3,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -8174,29 +8174,29 @@
                     {
                         "date": "2024-12-19",
                         "eps_actual": 1.09,
-                        "eps_estimate": 1.01,
-                        "surprise_pct": 7.5,
+                        "eps_estimate": 1.02,
+                        "surprise_pct": 7.1,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-03-26",
                         "eps_actual": 1.13,
-                        "eps_estimate": 1.05,
-                        "surprise_pct": 7.4,
+                        "eps_estimate": 1.06,
+                        "surprise_pct": 7.1,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-07-17",
                         "eps_actual": 1.09,
                         "eps_estimate": 1.07,
-                        "surprise_pct": 1.8,
+                        "surprise_pct": 1.9,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-09-24",
                         "eps_actual": 1.2,
-                        "eps_estimate": 1.19,
-                        "surprise_pct": 74.0,
+                        "eps_estimate": 1.2,
+                        "surprise_pct": 31.0,
                         "is_report_date": true
                     },
                     {
@@ -8210,7 +8210,7 @@
                         "date": "2026-03-25",
                         "eps_actual": 1.24,
                         "eps_estimate": 1.24,
-                        "surprise_pct": 6.0,
+                        "surprise_pct": 40.0,
                         "is_report_date": true
                     },
                     {
@@ -8236,14 +8236,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 362.16,
+                "price": 359.86,
                 "currency": "USD",
-                "market_cap": 324503535616.0,
+                "market_cap": 322442690560.0,
                 "beat_rate": 75,
                 "avg_surprise": 5.9,
                 "next_date": "2027-01-12",
-                "days_until": 39,
-                "date_estimate": false,
+                "days_until": 36,
+                "date_estimate": true,
                 "eps_estimate": 2.272,
                 "rev_estimate": 112400806360.0,
                 "last": {
@@ -8252,7 +8252,7 @@
                     "eps_estimate": 4.14,
                     "surprise_pct": 13.3,
                     "is_report_date": true,
-                    "days_ago": 52,
+                    "days_ago": 55,
                     "eps_yoy": 60.6,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -8326,14 +8326,14 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 358.41,
+                "price": 341.63,
                 "currency": "USD",
-                "market_cap": 1858883813376.0,
+                "market_cap": 1771854757888.0,
                 "beat_rate": 100,
                 "avg_surprise": 14.0,
                 "next_date": "2027-01-14",
-                "days_until": 41,
-                "date_estimate": false,
+                "days_until": 38,
+                "date_estimate": true,
                 "eps_estimate": 5.164,
                 "rev_estimate": 1707801676350.0,
                 "last": {
@@ -8342,7 +8342,7 @@
                     "eps_estimate": 4.52,
                     "surprise_pct": 1.7,
                     "is_report_date": true,
-                    "days_ago": 50,
+                    "days_ago": 53,
                     "eps_yoy": 57.5,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -8416,23 +8416,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 317.85,
+                "price": 315.57,
                 "currency": "USD",
-                "market_cap": 844085526528.0,
+                "market_cap": 838044024832.0,
                 "beat_rate": 75,
                 "avg_surprise": 6.2,
                 "next_date": "2027-01-14",
-                "days_until": 41,
+                "days_until": 38,
                 "date_estimate": false,
-                "eps_estimate": 5.844,
-                "rev_estimate": 51055329400.0,
+                "eps_estimate": 5.843,
+                "rev_estimate": 51055147590.0,
                 "last": {
                     "date": "2026-10-13",
                     "eps_actual": 5.75,
                     "eps_estimate": 5.94,
                     "surprise_pct": -3.2,
                     "is_report_date": true,
-                    "days_ago": 52,
+                    "days_ago": 55,
                     "eps_yoy": 13.4,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -8506,13 +8506,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 46.8,
+                "price": 46.63,
                 "currency": "USD",
-                "market_cap": 322929786880.0,
+                "market_cap": 321791229952.0,
                 "beat_rate": 88,
                 "avg_surprise": 4.2,
                 "next_date": "2027-01-15",
-                "days_until": 42,
+                "days_until": 39,
                 "date_estimate": false,
                 "eps_estimate": 1.117,
                 "rev_estimate": 30235461020.0,
@@ -8522,7 +8522,7 @@
                     "eps_estimate": 1.11,
                     "surprise_pct": -17.8,
                     "is_report_date": true,
-                    "days_ago": 51,
+                    "days_ago": 54,
                     "eps_yoy": -14.2,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -8562,8 +8562,8 @@
                     {
                         "date": "2026-01-14",
                         "eps_actual": 0.98,
-                        "eps_estimate": 0.96,
-                        "surprise_pct": 2.2,
+                        "eps_estimate": 0.95,
+                        "surprise_pct": 2.7,
                         "is_report_date": true
                     },
                     {
@@ -8596,14 +8596,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 57.98,
+                "price": 58.44,
                 "currency": "USD",
-                "market_cap": 238084784128.0,
+                "market_cap": 239953166336.0,
                 "beat_rate": 75,
-                "avg_surprise": 36.4,
+                "avg_surprise": 37.2,
                 "next_date": "2027-01-19",
-                "days_until": 46,
-                "date_estimate": false,
+                "days_until": 43,
+                "date_estimate": true,
                 "eps_estimate": 0.676,
                 "rev_estimate": 13446130180.0,
                 "last": {
@@ -8612,34 +8612,34 @@
                     "eps_estimate": 0.82,
                     "surprise_pct": 5.8,
                     "is_report_date": true,
-                    "days_ago": 45,
+                    "days_ago": 48,
                     "eps_yoy": 47.5,
-                    "revenue": 12874176000.0,
-                    "revenue_yoy": 11.8,
-                    "reaction_pct": -5.3,
+                    "revenue": null,
+                    "revenue_yoy": null,
+                    "reaction_pct": null,
                     "verdict": "BEAT",
-                    "summary": "Eps +5.8% boven verwachting, omzetgroei +11.8% j-o-j, markt afgestraft (-5.3% dag erna)"
+                    "summary": "Eps +5.8% boven verwachting"
                 },
                 "history": [
                     {
                         "date": "2025-01-21",
                         "eps_actual": 0.43,
                         "eps_estimate": 0.42,
-                        "surprise_pct": 1.8,
+                        "surprise_pct": 141.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-04-17",
                         "eps_actual": 0.66,
                         "eps_estimate": 0.57,
-                        "surprise_pct": 16.4,
+                        "surprise_pct": 16.8,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-07-17",
                         "eps_actual": 0.72,
-                        "eps_estimate": 0.71,
-                        "surprise_pct": 1.9,
+                        "eps_estimate": 0.7,
+                        "surprise_pct": 2.2,
                         "is_report_date": true
                     },
                     {
@@ -8659,8 +8659,8 @@
                     {
                         "date": "2026-04-16",
                         "eps_actual": 1.23,
-                        "eps_estimate": 1.32,
-                        "surprise_pct": -6.9,
+                        "eps_estimate": 1.25,
+                        "surprise_pct": -140.0,
                         "is_report_date": true
                     },
                     {
@@ -8686,13 +8686,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 819.5,
+                "price": 803.06,
                 "currency": "USD",
-                "market_cap": 236372148224.0,
+                "market_cap": 231630274560.0,
                 "beat_rate": 100,
                 "avg_surprise": 21.6,
                 "next_date": "2027-01-19",
-                "days_until": 46,
+                "days_until": 43,
                 "date_estimate": false,
                 "eps_estimate": 15.819,
                 "rev_estimate": 17776864400.0,
@@ -8702,7 +8702,7 @@
                     "eps_estimate": 13.09,
                     "surprise_pct": 30.0,
                     "is_report_date": true,
-                    "days_ago": 52,
+                    "days_ago": 55,
                     "eps_yoy": 38.9,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -8776,13 +8776,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 336.82,
+                "price": 329.98,
                 "currency": "USD",
-                "market_cap": 348053602304.0,
+                "market_cap": 340985479168.0,
                 "beat_rate": 100,
                 "avg_surprise": 14.9,
                 "next_date": "2027-01-21",
-                "days_until": 48,
+                "days_until": 45,
                 "date_estimate": false,
                 "eps_estimate": 2.029,
                 "rev_estimate": 13298054320.0,
@@ -8792,13 +8792,13 @@
                     "eps_estimate": 2.02,
                     "surprise_pct": 11.4,
                     "is_report_date": true,
-                    "days_ago": 45,
+                    "days_ago": 48,
                     "eps_yoy": 35.5,
-                    "revenue": 14118000000.0,
-                    "revenue_yoy": 15.9,
-                    "reaction_pct": -1.3,
+                    "revenue": null,
+                    "revenue_yoy": null,
+                    "reaction_pct": null,
                     "verdict": "BEAT",
-                    "summary": "Eps +11.4% boven verwachting, omzetgroei +15.9% j-o-j, markt afgestraft (-1.3% dag erna)"
+                    "summary": "Eps +11.4% boven verwachting"
                 },
                 "history": [
                     {
@@ -8866,13 +8866,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 175.88,
+                "price": 176.96,
                 "currency": "USD",
-                "market_cap": 407651680256.0,
+                "market_cap": 410143293440.0,
                 "beat_rate": 100,
                 "avg_surprise": 43.3,
                 "next_date": "2027-01-22",
-                "days_until": 49,
+                "days_until": 46,
                 "date_estimate": false,
                 "eps_estimate": 1.812,
                 "rev_estimate": 22850406960.0,
@@ -8882,13 +8882,13 @@
                     "eps_estimate": 1.89,
                     "surprise_pct": 5.7,
                     "is_report_date": true,
-                    "days_ago": 43,
+                    "days_ago": 46,
                     "eps_yoy": 0.5,
-                    "revenue": 23276000000.0,
-                    "revenue_yoy": 4.0,
-                    "reaction_pct": -2.1,
+                    "revenue": null,
+                    "revenue_yoy": null,
+                    "reaction_pct": null,
                     "verdict": "BEAT",
-                    "summary": "Eps +5.7% boven verwachting, omzetgroei +4.0% j-o-j, markt afgestraft (-2.1% dag erna)"
+                    "summary": "Eps +5.7% boven verwachting"
                 },
                 "history": [
                     {
@@ -8957,13 +8957,13 @@
                     "portfolio",
                     "mega-cap"
                 ],
-                "price": 430.97,
+                "price": 434.83,
                 "currency": "USD",
-                "market_cap": 804103847936.0,
+                "market_cap": 811305795584.0,
                 "beat_rate": 100,
                 "avg_surprise": 31.3,
                 "next_date": "2027-01-26",
-                "days_until": 53,
+                "days_until": 50,
                 "date_estimate": true,
                 "eps_estimate": 3.625,
                 "rev_estimate": 12196693020.0,
@@ -8973,7 +8973,7 @@
                     "eps_estimate": 3.44,
                     "surprise_pct": 114.0,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 16.8,
                     "revenue": 12139000000.0,
                     "revenue_yoy": 13.2,
@@ -9047,13 +9047,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 268.29,
+                "price": 268.39,
                 "currency": "USD",
-                "market_cap": 645857280000.0,
+                "market_cap": 646090784768.0,
                 "beat_rate": 88,
                 "avg_surprise": 47.0,
                 "next_date": "2027-01-26",
-                "days_until": 53,
+                "days_until": 50,
                 "date_estimate": false,
                 "eps_estimate": 2.01,
                 "rev_estimate": 26409307360.0,
@@ -9063,7 +9063,7 @@
                     "eps_estimate": 2.52,
                     "surprise_pct": 2.7,
                     "is_report_date": true,
-                    "days_ago": 52,
+                    "days_ago": 55,
                     "eps_yoy": -7.5,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -9137,14 +9137,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 450.0,
+                "price": 451.54,
                 "currency": "USD",
-                "market_cap": 3341787594752.0,
+                "market_cap": 3353223888896.0,
                 "beat_rate": 100,
                 "avg_surprise": 7.2,
                 "next_date": "2027-01-27",
-                "days_until": 54,
-                "date_estimate": false,
+                "days_until": 51,
+                "date_estimate": true,
                 "eps_estimate": 4.853,
                 "rev_estimate": 96677730320.0,
                 "last": {
@@ -9153,7 +9153,7 @@
                     "eps_estimate": 4.72,
                     "surprise_pct": 3.6,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 18.4,
                     "revenue": 92279000000.0,
                     "revenue_yoy": 18.8,
@@ -9221,21 +9221,111 @@
                 ]
             },
             {
+                "ticker": "META",
+                "name": "Meta Platforms, Inc.",
+                "sector": "Communication Services",
+                "tags": [
+                    "mega-cap"
+                ],
+                "price": 652.6,
+                "currency": "USD",
+                "market_cap": 1668202889216.0,
+                "beat_rate": 62,
+                "avg_surprise": -0.1,
+                "next_date": "2027-01-27",
+                "days_until": 51,
+                "date_estimate": true,
+                "eps_estimate": 8.719,
+                "rev_estimate": 75180017350.0,
+                "last": {
+                    "date": "2026-10-21",
+                    "eps_actual": 3.83,
+                    "eps_estimate": 5.42,
+                    "surprise_pct": -29.3,
+                    "is_report_date": true,
+                    "days_ago": 47,
+                    "eps_yoy": 264.8,
+                    "revenue": null,
+                    "revenue_yoy": null,
+                    "reaction_pct": null,
+                    "verdict": "MISS",
+                    "summary": "Eps -29.3% onder verwachting"
+                },
+                "history": [
+                    {
+                        "date": "2025-01-29",
+                        "eps_actual": 8.02,
+                        "eps_estimate": 6.76,
+                        "surprise_pct": 18.7,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-04-30",
+                        "eps_actual": 6.43,
+                        "eps_estimate": 5.22,
+                        "surprise_pct": 23.1,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-07-30",
+                        "eps_actual": 7.14,
+                        "eps_estimate": 5.9,
+                        "surprise_pct": 21.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-10-29",
+                        "eps_actual": 1.05,
+                        "eps_estimate": 6.71,
+                        "surprise_pct": -84.3,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-01-28",
+                        "eps_actual": 8.88,
+                        "eps_estimate": 8.22,
+                        "surprise_pct": 8.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-04-29",
+                        "eps_actual": 10.44,
+                        "eps_estimate": 6.66,
+                        "surprise_pct": 56.8,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-07-29",
+                        "eps_actual": 6.18,
+                        "eps_estimate": 7.22,
+                        "surprise_pct": -14.4,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-10-21",
+                        "eps_actual": 3.83,
+                        "eps_estimate": 5.42,
+                        "surprise_pct": -29.3,
+                        "is_report_date": true
+                    }
+                ]
+            },
+            {
                 "ticker": "TSLA",
                 "name": "Tesla, Inc.",
                 "sector": "Consumer Cyclical",
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 410.65,
+                "price": 366.07,
                 "currency": "USD",
-                "market_cap": 1623200104448.0,
+                "market_cap": 1447005913088.0,
                 "beat_rate": 38,
                 "avg_surprise": -20.8,
                 "next_date": "2027-01-27",
-                "days_until": 54,
-                "date_estimate": false,
-                "eps_estimate": 0.505,
+                "days_until": 51,
+                "date_estimate": true,
+                "eps_estimate": 0.503,
                 "rev_estimate": 29097152960.0,
                 "last": {
                     "date": "2026-10-21",
@@ -9243,13 +9333,13 @@
                     "eps_estimate": 0.45,
                     "surprise_pct": 6.4,
                     "is_report_date": true,
-                    "days_ago": 44,
+                    "days_ago": 47,
                     "eps_yoy": -4.0,
-                    "revenue": 28046000000.0,
-                    "revenue_yoy": -0.2,
-                    "reaction_pct": -3.1,
+                    "revenue": null,
+                    "revenue_yoy": null,
+                    "reaction_pct": null,
                     "verdict": "BEAT",
-                    "summary": "Eps +6.4% boven verwachting, omzetkrimp -0.2% j-o-j, markt afgestraft (-3.1% dag erna)"
+                    "summary": "Eps +6.4% boven verwachting"
                 },
                 "history": [
                     {
@@ -9311,109 +9401,19 @@
                 ]
             },
             {
-                "ticker": "META",
-                "name": "Meta Platforms, Inc.",
-                "sector": "Communication Services",
-                "tags": [
-                    "mega-cap"
-                ],
-                "price": 625.7,
-                "currency": "USD",
-                "market_cap": 1599440158720.0,
-                "beat_rate": 75,
-                "avg_surprise": 5.6,
-                "next_date": "2027-01-27",
-                "days_until": 54,
-                "date_estimate": true,
-                "eps_estimate": 8.719,
-                "rev_estimate": 75180017350.0,
-                "last": {
-                    "date": "2026-10-21",
-                    "eps_actual": 3.83,
-                    "eps_estimate": 5.42,
-                    "surprise_pct": -29.3,
-                    "is_report_date": true,
-                    "days_ago": 44,
-                    "eps_yoy": -47.2,
-                    "revenue": 64601000000.0,
-                    "revenue_yoy": 26.1,
-                    "reaction_pct": -7.0,
-                    "verdict": "MISS",
-                    "summary": "Eps -29.3% onder verwachting, omzetgroei +26.1% j-o-j, markt afgestraft (-7.0% dag erna)"
-                },
-                "history": [
-                    {
-                        "date": "2025-01-29",
-                        "eps_actual": 8.02,
-                        "eps_estimate": 6.74,
-                        "surprise_pct": 19.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-30",
-                        "eps_actual": 6.43,
-                        "eps_estimate": 5.21,
-                        "surprise_pct": 23.5,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-30",
-                        "eps_actual": 7.14,
-                        "eps_estimate": 5.86,
-                        "surprise_pct": 21.8,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-29",
-                        "eps_actual": 7.25,
-                        "eps_estimate": 6.67,
-                        "surprise_pct": 8.7,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-01-28",
-                        "eps_actual": 8.88,
-                        "eps_estimate": 8.22,
-                        "surprise_pct": 8.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-29",
-                        "eps_actual": 7.31,
-                        "eps_estimate": 6.82,
-                        "surprise_pct": 7.2,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-29",
-                        "eps_actual": 6.18,
-                        "eps_estimate": 7.22,
-                        "surprise_pct": -14.4,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-21",
-                        "eps_actual": 3.83,
-                        "eps_estimate": 5.42,
-                        "surprise_pct": -29.3,
-                        "is_report_date": true
-                    }
-                ]
-            },
-            {
                 "ticker": "ASML",
                 "name": "ASML Holding N.V. - New York Re",
                 "sector": "Technology",
                 "tags": [
                     "watchlist"
                 ],
-                "price": 1323.35,
+                "price": 1321.81,
                 "currency": "USD",
-                "market_cap": 510042537984.0,
+                "market_cap": 509449043968.0,
                 "beat_rate": 88,
                 "avg_surprise": 5.5,
                 "next_date": "2027-01-27",
-                "days_until": 54,
+                "days_until": 51,
                 "date_estimate": false,
                 "eps_estimate": 15.388,
                 "rev_estimate": 14817753300.0,
@@ -9423,7 +9423,7 @@
                     "eps_estimate": 10.76,
                     "surprise_pct": 9.9,
                     "is_report_date": true,
-                    "days_ago": 51,
+                    "days_ago": 54,
                     "eps_yoy": 115.3,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -9497,13 +9497,13 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 87.44,
+                "price": 87.1,
                 "currency": "USD",
-                "market_cap": 183388454912.0,
+                "market_cap": 182675357696.0,
                 "beat_rate": 100,
                 "avg_surprise": 28.6,
                 "next_date": "2027-01-27",
-                "days_until": 54,
+                "days_until": 51,
                 "date_estimate": true,
                 "eps_estimate": 0.577,
                 "rev_estimate": 7954996850.0,
@@ -9513,13 +9513,13 @@
                     "eps_estimate": 1.19,
                     "surprise_pct": 4.2,
                     "is_report_date": true,
-                    "days_ago": 44,
+                    "days_ago": 47,
                     "eps_yoy": 9.7,
-                    "revenue": 8090000000.0,
-                    "revenue_yoy": 1.6,
-                    "reaction_pct": 4.6,
+                    "revenue": null,
+                    "revenue_yoy": null,
+                    "reaction_pct": null,
                     "verdict": "BEAT",
-                    "summary": "Eps +4.2% boven verwachting, omzetgroei +1.6% j-o-j, markt beloond (+4.6% dag erna)"
+                    "summary": "Eps +4.2% boven verwachting"
                 },
                 "history": [
                     {
@@ -9587,15 +9587,15 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 84.46,
+                "price": 83.57,
                 "currency": "USD",
-                "market_cap": 87662469120.0,
+                "market_cap": 86743547904.0,
                 "beat_rate": 88,
                 "avg_surprise": 12.0,
                 "next_date": "2027-01-27",
-                "days_until": 54,
+                "days_until": 51,
                 "date_estimate": true,
-                "eps_estimate": 1.068,
+                "eps_estimate": 1.066,
                 "rev_estimate": 4370528970.0,
                 "last": {
                     "date": "2026-10-28",
@@ -9603,7 +9603,7 @@
                     "eps_estimate": 1.02,
                     "surprise_pct": -2.3,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 4.2,
                     "revenue": 4106000000.0,
                     "revenue_yoy": 20.5,
@@ -9677,23 +9677,23 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 79.24,
+                "price": 78.14,
                 "currency": "USD",
-                "market_cap": 30167500800.0,
+                "market_cap": 29748719616.0,
                 "beat_rate": 62,
                 "avg_surprise": 0.8,
                 "next_date": "2027-01-27",
-                "days_until": 54,
+                "days_until": 51,
                 "date_estimate": true,
                 "eps_estimate": 1.075,
-                "rev_estimate": 3944430290.0,
+                "rev_estimate": 3941359080.0,
                 "last": {
                     "date": "2026-10-28",
                     "eps_actual": 1.05,
                     "eps_estimate": 1.01,
                     "surprise_pct": 3.5,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 0.0,
                     "revenue": 3914000000.0,
                     "revenue_yoy": 6.1,
@@ -9768,14 +9768,14 @@
                     "watchlist",
                     "mega-cap"
                 ],
-                "price": 345.87,
+                "price": 346.37,
                 "currency": "USD",
-                "market_cap": 5026245771264.0,
+                "market_cap": 5033366126592.0,
                 "beat_rate": 100,
-                "avg_surprise": 5.0,
+                "avg_surprise": 5.1,
                 "next_date": "2027-01-28",
-                "days_until": 55,
-                "date_estimate": false,
+                "days_until": 52,
+                "date_estimate": true,
                 "eps_estimate": 2.911,
                 "rev_estimate": 156429989490.0,
                 "last": {
@@ -9784,7 +9784,7 @@
                     "eps_estimate": 1.98,
                     "surprise_pct": 5.8,
                     "is_report_date": true,
-                    "days_ago": 32,
+                    "days_ago": 35,
                     "eps_yoy": 13.5,
                     "revenue": 114477000000.0,
                     "revenue_yoy": 11.7,
@@ -9796,8 +9796,8 @@
                     {
                         "date": "2025-01-30",
                         "eps_actual": 2.4,
-                        "eps_estimate": 2.35,
-                        "surprise_pct": 2.3,
+                        "eps_estimate": 2.34,
+                        "surprise_pct": 2.5,
                         "is_report_date": true
                     },
                     {
@@ -9811,7 +9811,7 @@
                         "date": "2025-07-31",
                         "eps_actual": 1.57,
                         "eps_estimate": 1.43,
-                        "surprise_pct": 9.5,
+                        "surprise_pct": 10.1,
                         "is_report_date": true
                     },
                     {
@@ -9825,7 +9825,7 @@
                         "date": "2026-01-29",
                         "eps_actual": 2.84,
                         "eps_estimate": 2.67,
-                        "surprise_pct": 6.2,
+                        "surprise_pct": 6.3,
                         "is_report_date": true
                     },
                     {
@@ -9858,23 +9858,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 668.06,
+                "price": 676.23,
                 "currency": "USD",
-                "market_cap": 581997953024.0,
+                "market_cap": 589115424768.0,
                 "beat_rate": 100,
                 "avg_surprise": 4.7,
                 "next_date": "2027-01-28",
-                "days_until": 55,
-                "date_estimate": false,
-                "eps_estimate": 5.113,
-                "rev_estimate": 9914548610.0,
+                "days_until": 52,
+                "date_estimate": true,
+                "eps_estimate": 5.112,
+                "rev_estimate": 9911893770.0,
                 "last": {
                     "date": "2026-10-29",
                     "eps_actual": 5.31,
                     "eps_estimate": 5.17,
                     "surprise_pct": 2.7,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 21.2,
                     "revenue": 9807000000.0,
                     "revenue_yoy": 14.0,
@@ -9948,14 +9948,14 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 58.51,
+                "price": 54.76,
                 "currency": "USD",
-                "market_cap": 310980640768.0,
+                "market_cap": 291071688704.0,
                 "beat_rate": 88,
                 "avg_surprise": 885.8,
                 "next_date": "2027-01-28",
-                "days_until": 55,
-                "date_estimate": false,
+                "days_until": 52,
+                "date_estimate": true,
                 "eps_estimate": 0.249,
                 "rev_estimate": 15618519180.0,
                 "last": {
@@ -9964,7 +9964,7 @@
                     "eps_estimate": 0.4,
                     "surprise_pct": 30.3,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 126.1,
                     "revenue": 16513000000.0,
                     "revenue_yoy": 20.9,
@@ -10038,14 +10038,14 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 79.28,
+                "price": 79.21,
                 "currency": "USD",
-                "market_cap": 131877273600.0,
+                "market_cap": 131760840704.0,
                 "beat_rate": 75,
                 "avg_surprise": -5.9,
                 "next_date": "2027-01-28",
-                "days_until": 55,
-                "date_estimate": false,
+                "days_until": 52,
+                "date_estimate": true,
                 "eps_estimate": 1.384,
                 "rev_estimate": 5181245500.0,
                 "last": {
@@ -10054,7 +10054,7 @@
                     "eps_estimate": 1.51,
                     "surprise_pct": 91.0,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 4.8,
                     "revenue": 5441000000.0,
                     "revenue_yoy": 3.6,
@@ -10128,13 +10128,13 @@
                 "tags": [
                     "portfolio"
                 ],
-                "price": 4.45,
+                "price": 4.49,
                 "currency": "EUR",
-                "market_cap": 16782168064.0,
+                "market_cap": 16917965824.0,
                 "beat_rate": 0,
                 "avg_surprise": -18.7,
                 "next_date": "2027-01-28",
-                "days_until": 55,
+                "days_until": 52,
                 "date_estimate": false,
                 "eps_estimate": 0.269,
                 "rev_estimate": 1513434480.0,
@@ -10144,7 +10144,7 @@
                     "eps_estimate": 0.06,
                     "surprise_pct": -60.0,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 20.0,
                     "revenue": 1463000000.0,
                     "revenue_yoy": null,
@@ -10218,14 +10218,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 162.3,
+                "price": 162.94,
                 "currency": "USD",
-                "market_cap": 662057844736.0,
+                "market_cap": 664648089600.0,
                 "beat_rate": 88,
                 "avg_surprise": 44.1,
                 "next_date": "2027-01-29",
-                "days_until": 56,
-                "date_estimate": false,
+                "days_until": 53,
+                "date_estimate": true,
                 "eps_estimate": 4.095,
                 "rev_estimate": 123400686720.0,
                 "last": {
@@ -10234,7 +10234,7 @@
                     "eps_estimate": 4.03,
                     "surprise_pct": 4.9,
                     "is_report_date": true,
-                    "days_ago": 35,
+                    "days_ago": 38,
                     "eps_yoy": 125.0,
                     "revenue": 110503000000.0,
                     "revenue_yoy": 32.6,
@@ -10308,23 +10308,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 212.31,
+                "price": 213.08,
                 "currency": "USD",
-                "market_cap": 414270652416.0,
+                "market_cap": 415773130752.0,
                 "beat_rate": 88,
                 "avg_surprise": 25.9,
                 "next_date": "2027-01-29",
-                "days_until": 56,
+                "days_until": 53,
                 "date_estimate": true,
-                "eps_estimate": 5.578,
-                "rev_estimate": 66191096950.0,
+                "eps_estimate": 5.635,
+                "rev_estimate": 66562815409.0,
                 "last": {
                     "date": "2026-10-30",
                     "eps_actual": 5.28,
                     "eps_estimate": 4.87,
                     "surprise_pct": 8.5,
                     "is_report_date": true,
-                    "days_ago": 35,
+                    "days_ago": 38,
                     "eps_yoy": 185.4,
                     "revenue": 65237000000.0,
                     "revenue_yoy": 35.4,
@@ -10399,13 +10399,13 @@
                     "watchlist",
                     "mega-cap"
                 ],
-                "price": 177.92,
+                "price": 177.19,
                 "currency": "USD",
-                "market_cap": 428697812992.0,
+                "market_cap": 426938892288.0,
                 "beat_rate": 100,
                 "avg_surprise": 28.7,
                 "next_date": "2027-02-01",
-                "days_until": 59,
+                "days_until": 56,
                 "date_estimate": true,
                 "eps_estimate": 0.523,
                 "rev_estimate": 2674889040.0,
@@ -10415,7 +10415,7 @@
                     "eps_estimate": 0.41,
                     "surprise_pct": 8.4,
                     "is_report_date": true,
-                    "days_ago": 32,
+                    "days_ago": 35,
                     "eps_yoy": 109.5,
                     "revenue": 2313411000.0,
                     "revenue_yoy": 95.9,
@@ -10490,13 +10490,13 @@
                     "watchlist",
                     "mega-cap"
                 ],
-                "price": 451.14,
+                "price": 427.73,
                 "currency": "USD",
-                "market_cap": 746666328064.0,
+                "market_cap": 707921248256.0,
                 "beat_rate": 88,
                 "avg_surprise": 8.9,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": true,
                 "eps_estimate": 2.931,
                 "rev_estimate": 17056738549.0,
@@ -10506,7 +10506,7 @@
                     "eps_estimate": 1.95,
                     "surprise_pct": 7.4,
                     "is_report_date": true,
-                    "days_ago": 31,
+                    "days_ago": 34,
                     "eps_yoy": 74.2,
                     "revenue": 13377000000.0,
                     "revenue_yoy": 44.7,
@@ -10580,13 +10580,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 144.56,
+                "price": 142.94,
                 "currency": "USD",
-                "market_cap": 356375920640.0,
+                "market_cap": 352382222336.0,
                 "beat_rate": 100,
                 "avg_surprise": 31.4,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": false,
                 "eps_estimate": 1.745,
                 "rev_estimate": 16283245050.0,
@@ -10596,7 +10596,7 @@
                     "eps_estimate": 2.08,
                     "surprise_pct": 19.6,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": -3.5,
                     "revenue": 18085000000.0,
                     "revenue_yoy": 4.7,
@@ -10670,13 +10670,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 586.44,
+                "price": 561.15,
                 "currency": "USD",
-                "market_cap": 268351537152.0,
+                "market_cap": 256778977280.0,
                 "beat_rate": 75,
                 "avg_surprise": 8.6,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": false,
                 "eps_estimate": 6.458,
                 "rev_estimate": 20769648150.0,
@@ -10686,7 +10686,7 @@
                     "eps_estimate": 7.03,
                     "surprise_pct": 2.4,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 45.5,
                     "revenue": 20682000000.0,
                     "revenue_yoy": 17.3,
@@ -10754,111 +10754,20 @@
                 ]
             },
             {
-                "ticker": "PEP",
-                "name": "Pepsico, Inc.",
-                "sector": "Consumer Defensive",
-                "tags": [
-                    "portfolio",
-                    "mega-cap"
-                ],
-                "price": 138.17,
-                "currency": "USD",
-                "market_cap": 188289941504.0,
-                "beat_rate": 75,
-                "avg_surprise": 27.7,
-                "next_date": "2027-02-02",
-                "days_until": 60,
-                "date_estimate": false,
-                "eps_estimate": 2.241,
-                "rev_estimate": 30430699710.0,
-                "last": {
-                    "date": "2026-10-08",
-                    "eps_actual": 2.34,
-                    "eps_estimate": 2.3,
-                    "surprise_pct": 1.9,
-                    "is_report_date": true,
-                    "days_ago": 57,
-                    "eps_yoy": 2.2,
-                    "revenue": null,
-                    "revenue_yoy": null,
-                    "reaction_pct": null,
-                    "verdict": "INLINE",
-                    "summary": "Eps in lijn (+1.9%)"
-                },
-                "history": [
-                    {
-                        "date": "2025-02-04",
-                        "eps_actual": 1.96,
-                        "eps_estimate": 1.94,
-                        "surprise_pct": 90.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-24",
-                        "eps_actual": 1.48,
-                        "eps_estimate": 1.49,
-                        "surprise_pct": -77.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-17",
-                        "eps_actual": 2.12,
-                        "eps_estimate": 2.03,
-                        "surprise_pct": 4.5,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-09",
-                        "eps_actual": 2.29,
-                        "eps_estimate": 2.26,
-                        "surprise_pct": 133.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-02-03",
-                        "eps_actual": 2.26,
-                        "eps_estimate": 2.24,
-                        "surprise_pct": 102.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-16",
-                        "eps_actual": 1.61,
-                        "eps_estimate": 1.55,
-                        "surprise_pct": 3.8,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-09",
-                        "eps_actual": 2.2,
-                        "eps_estimate": 2.21,
-                        "surprise_pct": -37.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-08",
-                        "eps_actual": 2.34,
-                        "eps_estimate": 2.3,
-                        "surprise_pct": 1.9,
-                        "is_report_date": true
-                    }
-                ]
-            },
-            {
                 "ticker": "EMR",
                 "name": "Emerson Electric Company",
                 "sector": "Industrials",
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 166.98,
+                "price": 162.97,
                 "currency": "USD",
-                "market_cap": 91605229568.0,
+                "market_cap": 89405341696.0,
                 "beat_rate": 100,
                 "avg_surprise": 25.9,
                 "next_date": "2027-02-02",
-                "days_until": 60,
-                "date_estimate": false,
+                "days_until": 57,
+                "date_estimate": true,
                 "eps_estimate": 1.62,
                 "rev_estimate": 4592465410.0,
                 "last": {
@@ -10867,13 +10776,13 @@
                     "eps_estimate": 1.85,
                     "surprise_pct": 48.0,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": 14.8,
                     "revenue": 5201000000.0,
-                    "revenue_yoy": 7.1,
+                    "revenue_yoy": 14.2,
                     "reaction_pct": -4.6,
                     "verdict": "BEAT",
-                    "summary": "Eps +48.0% boven verwachting, omzetgroei +7.1% j-o-j, markt afgestraft (-4.6% dag erna)"
+                    "summary": "Eps +48.0% boven verwachting, omzetgroei +14.2% j-o-j, markt afgestraft (-4.6% dag erna)"
                 },
                 "history": [
                     {
@@ -10941,14 +10850,14 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 288.23,
+                "price": 282.98,
                 "currency": "USD",
-                "market_cap": 81914970112.0,
+                "market_cap": 80422920192.0,
                 "beat_rate": 100,
-                "avg_surprise": 46.8,
+                "avg_surprise": 48.6,
                 "next_date": "2027-02-02",
-                "days_until": 60,
-                "date_estimate": false,
+                "days_until": 57,
+                "date_estimate": true,
                 "eps_estimate": 2.995,
                 "rev_estimate": 4286633770.0,
                 "last": {
@@ -10957,7 +10866,7 @@
                     "eps_estimate": 2.97,
                     "surprise_pct": 88.0,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 6.8,
                     "revenue": 4236000000.0,
                     "revenue_yoy": 4.4,
@@ -10969,43 +10878,43 @@
                     {
                         "date": "2025-02-05",
                         "eps_actual": 2.54,
-                        "eps_estimate": 2.5,
-                        "surprise_pct": 1.5,
+                        "eps_estimate": 2.49,
+                        "surprise_pct": 1.9,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-04-30",
                         "eps_actual": 2.38,
                         "eps_estimate": 2.35,
-                        "surprise_pct": 109.0,
+                        "surprise_pct": 114.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-07-30",
                         "eps_actual": 2.58,
-                        "eps_estimate": 2.56,
-                        "surprise_pct": 62.0,
+                        "eps_estimate": 2.57,
+                        "surprise_pct": 52.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-10-24",
                         "eps_actual": 2.81,
-                        "eps_estimate": 2.72,
-                        "surprise_pct": 3.5,
+                        "eps_estimate": 2.7,
+                        "surprise_pct": 4.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-02-03",
                         "eps_actual": 2.72,
                         "eps_estimate": 2.69,
-                        "surprise_pct": 105.0,
+                        "surprise_pct": 124.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-04-30",
                         "eps_actual": 2.66,
                         "eps_estimate": 2.56,
-                        "surprise_pct": 3.8,
+                        "surprise_pct": 3.7,
                         "is_report_date": true
                     },
                     {
@@ -11031,13 +10940,13 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 324.28,
+                "price": 312.79,
                 "currency": "USD",
-                "market_cap": 75946164224.0,
+                "market_cap": 73255223296.0,
                 "beat_rate": 75,
                 "avg_surprise": 2.5,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": false,
                 "eps_estimate": 6.459,
                 "rev_estimate": 25456682320.0,
@@ -11047,13 +10956,13 @@
                     "eps_estimate": 3.38,
                     "surprise_pct": 10.5,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": -38.4,
                     "revenue": 22855000000.0,
-                    "revenue_yoy": -2.6,
+                    "revenue_yoy": 2.7,
                     "reaction_pct": 1.1,
                     "verdict": "BEAT",
-                    "summary": "Eps +10.5% boven verwachting, omzetkrimp -2.6% j-o-j, markt beloond (+1.1% dag erna)"
+                    "summary": "Eps +10.5% boven verwachting, omzetgroei +2.7% j-o-j, markt beloond (+1.1% dag erna)"
                 },
                 "history": [
                     {
@@ -11121,13 +11030,13 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 45.38,
+                "price": 44.68,
                 "currency": "USD",
-                "market_cap": 20958558208.0,
+                "market_cap": 20635265024.0,
                 "beat_rate": 50,
                 "avg_surprise": -31.1,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": true,
                 "eps_estimate": 0.799,
                 "rev_estimate": 5639703250.0,
@@ -11137,7 +11046,7 @@
                     "eps_estimate": 0.98,
                     "surprise_pct": -3.0,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": -5.0,
                     "revenue": 6129000000.0,
                     "revenue_yoy": 6.7,
@@ -11211,13 +11120,13 @@
                 "tags": [
                     "portfolio"
                 ],
-                "price": 21.88,
+                "price": 20.96,
                 "currency": "USD",
-                "market_cap": 2895036416.0,
+                "market_cap": 2773307136.0,
                 "beat_rate": 62,
                 "avg_surprise": -0.1,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": true,
                 "eps_estimate": 0.271,
                 "rev_estimate": 239552680.0,
@@ -11227,7 +11136,7 @@
                     "eps_estimate": 0.5,
                     "surprise_pct": -18.7,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": -54.4,
                     "revenue": 293329000.0,
                     "revenue_yoy": -28.5,
@@ -11301,14 +11210,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 285.39,
+                "price": 288.85,
                 "currency": "USD",
-                "market_cap": 3508584841216.0,
+                "market_cap": 3551122948096.0,
                 "beat_rate": 88,
                 "avg_surprise": 59.2,
                 "next_date": "2027-02-03",
-                "days_until": 61,
-                "date_estimate": false,
+                "days_until": 58,
+                "date_estimate": true,
                 "eps_estimate": 3.253,
                 "rev_estimate": 142292541110.0,
                 "last": {
@@ -11317,7 +11226,7 @@
                     "eps_estimate": 3.01,
                     "surprise_pct": -29.5,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": -26.1,
                     "revenue": 127577000000.0,
                     "revenue_yoy": 24.7,
@@ -11337,7 +11246,7 @@
                         "date": "2025-04-24",
                         "eps_actual": 2.81,
                         "eps_estimate": 2.01,
-                        "surprise_pct": 39.8,
+                        "surprise_pct": 40.1,
                         "is_report_date": true
                     },
                     {
@@ -11391,23 +11300,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 1424.07,
+                "price": 1421.32,
                 "currency": "USD",
-                "market_cap": 1268483227648.0,
+                "market_cap": 1266029166592.0,
                 "beat_rate": 88,
                 "avg_surprise": 14.2,
                 "next_date": "2027-02-03",
-                "days_until": 61,
+                "days_until": 58,
                 "date_estimate": true,
-                "eps_estimate": 11.262,
-                "rev_estimate": 24725153700.0,
+                "eps_estimate": 11.257,
+                "rev_estimate": 24790420370.0,
                 "last": {
                     "date": "2026-10-29",
                     "eps_actual": 7.48,
                     "eps_estimate": 6.35,
                     "surprise_pct": 17.9,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 6.6,
                     "revenue": 24397000000.0,
                     "revenue_yoy": 38.6,
@@ -11481,14 +11390,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 289.55,
+                "price": 290.68,
                 "currency": "USD",
-                "market_cap": 511813255168.0,
+                "market_cap": 513810694144.0,
                 "beat_rate": 88,
                 "avg_surprise": 24.8,
                 "next_date": "2027-02-03",
-                "days_until": 61,
-                "date_estimate": false,
+                "days_until": 58,
+                "date_estimate": true,
                 "eps_estimate": 3.883,
                 "rev_estimate": 18402925730.0,
                 "last": {
@@ -11497,7 +11406,7 @@
                     "eps_estimate": 3.76,
                     "surprise_pct": 147.0,
                     "is_report_date": true,
-                    "days_ago": 35,
+                    "days_ago": 38,
                     "eps_yoy": 105.4,
                     "revenue": 17404000000.0,
                     "revenue_yoy": 10.3,
@@ -11571,23 +11480,23 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 144.29,
+                "price": 136.52,
                 "currency": "USD",
-                "market_cap": 86602817536.0,
+                "market_cap": 81939267584.0,
                 "beat_rate": 100,
                 "avg_surprise": 5.6,
                 "next_date": "2027-02-03",
-                "days_until": 61,
+                "days_until": 58,
                 "date_estimate": true,
                 "eps_estimate": 1.212,
-                "rev_estimate": 6513639120.0,
+                "rev_estimate": 6513664120.0,
                 "last": {
                     "date": "2026-10-27",
                     "eps_actual": 1.66,
                     "eps_estimate": 1.59,
                     "surprise_pct": 4.6,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 31.7,
                     "revenue": 7113000000.0,
                     "revenue_yoy": 10.4,
@@ -11661,13 +11570,13 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 114.03,
+                "price": 113.82,
                 "currency": "USD",
-                "market_cap": 41316540416.0,
+                "market_cap": 41240453120.0,
                 "beat_rate": 100,
                 "avg_surprise": 62.8,
                 "next_date": "2027-02-03",
-                "days_until": 61,
+                "days_until": 58,
                 "date_estimate": false,
                 "eps_estimate": 1.218,
                 "rev_estimate": 4493921730.0,
@@ -11677,7 +11586,7 @@
                     "eps_estimate": 0.51,
                     "surprise_pct": 41.9,
                     "is_report_date": true,
-                    "days_ago": 32,
+                    "days_ago": 35,
                     "eps_yoy": 125.0,
                     "revenue": 3715000000.0,
                     "revenue_yoy": 6.7,
@@ -11752,14 +11661,14 @@
                     "bot",
                     "kandidaat"
                 ],
-                "price": 186.44,
+                "price": 186.11,
                 "currency": "USD",
-                "market_cap": 14078353408.0,
+                "market_cap": 14053419008.0,
                 "beat_rate": 75,
                 "avg_surprise": -8.1,
                 "next_date": "2027-02-03",
-                "days_until": 61,
-                "date_estimate": false,
+                "days_until": 58,
+                "date_estimate": true,
                 "eps_estimate": 2.406,
                 "rev_estimate": 2289639670.0,
                 "last": {
@@ -11768,7 +11677,7 @@
                     "eps_estimate": 2.32,
                     "surprise_pct": 4.1,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 2.1,
                     "revenue": 2331500000.0,
                     "revenue_yoy": 5.2,
@@ -11842,13 +11751,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 254.52,
+                "price": 255.22,
                 "currency": "USD",
-                "market_cap": 2752159940608.0,
+                "market_cap": 2759675084800.0,
                 "beat_rate": 88,
                 "avg_surprise": 49.5,
                 "next_date": "2027-02-04",
-                "days_until": 62,
+                "days_until": 59,
                 "date_estimate": true,
                 "eps_estimate": 2.491,
                 "rev_estimate": 244980536200.0,
@@ -11858,34 +11767,34 @@
                     "eps_estimate": 1.96,
                     "surprise_pct": -3.5,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": -3.1,
                     "revenue": 201944000000.0,
-                    "revenue_yoy": 12.1,
+                    "revenue_yoy": 20.4,
                     "reaction_pct": -1.4,
                     "verdict": "MISS",
-                    "summary": "Eps -3.5% onder verwachting, omzetgroei +12.1% j-o-j, markt afgestraft (-1.4% dag erna)"
+                    "summary": "Eps -3.5% onder verwachting, omzetgroei +20.4% j-o-j, markt afgestraft (-1.4% dag erna)"
                 },
                 "history": [
                     {
                         "date": "2025-02-06",
                         "eps_actual": 1.86,
                         "eps_estimate": 1.48,
-                        "surprise_pct": 25.3,
+                        "surprise_pct": 25.4,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-05-01",
                         "eps_actual": 1.59,
                         "eps_estimate": 1.36,
-                        "surprise_pct": 16.8,
+                        "surprise_pct": 17.1,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-07-31",
                         "eps_actual": 1.68,
-                        "eps_estimate": 1.32,
-                        "surprise_pct": 27.2,
+                        "eps_estimate": 1.33,
+                        "surprise_pct": 26.1,
                         "is_report_date": true
                     },
                     {
@@ -11938,7 +11847,7 @@
                 "beat_rate": 50,
                 "avg_surprise": 10.0,
                 "next_date": "2027-02-04",
-                "days_until": 62,
+                "days_until": 59,
                 "date_estimate": false,
                 "eps_estimate": 0.266,
                 "rev_estimate": 3889336700.0,
@@ -11948,7 +11857,7 @@
                     "eps_estimate": 0.294,
                     "surprise_pct": -1.4,
                     "is_report_date": false,
-                    "days_ago": 65,
+                    "days_ago": 68,
                     "eps_yoy": null,
                     "revenue": null,
                     "revenue_yoy": null,
@@ -11994,14 +11903,14 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 97.39,
+                "price": 98.95,
                 "currency": "USD",
-                "market_cap": 18805397504.0,
+                "market_cap": 19106623488.0,
                 "beat_rate": 100,
-                "avg_surprise": 130.9,
+                "avg_surprise": 156.8,
                 "next_date": "2027-02-04",
-                "days_until": 62,
-                "date_estimate": false,
+                "days_until": 59,
+                "date_estimate": true,
                 "eps_estimate": 2.455,
                 "rev_estimate": 1024910010.0,
                 "last": {
@@ -12010,8 +11919,8 @@
                     "eps_estimate": 1.33,
                     "surprise_pct": 5.6,
                     "is_report_date": true,
-                    "days_ago": 36,
-                    "eps_yoy": 11.1,
+                    "days_ago": 39,
+                    "eps_yoy": 75.0,
                     "revenue": 894957000.0,
                     "revenue_yoy": 53.0,
                     "reaction_pct": -29.2,
@@ -12035,30 +11944,30 @@
                     },
                     {
                         "date": "2025-07-31",
-                        "eps_actual": 0.92,
+                        "eps_actual": 0.45,
                         "eps_estimate": 0.19,
-                        "surprise_pct": 34.0,
+                        "surprise_pct": 138.4,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-10-30",
-                        "eps_actual": 1.26,
-                        "eps_estimate": 1.05,
-                        "surprise_pct": 20.7,
+                        "eps_actual": 0.8,
+                        "eps_estimate": 0.52,
+                        "surprise_pct": 53.8,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-02-05",
-                        "eps_actual": 1.68,
-                        "eps_estimate": 1.45,
-                        "surprise_pct": 16.4,
+                        "eps_actual": 1.24,
+                        "eps_estimate": 0.93,
+                        "surprise_pct": 33.1,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-04-30",
-                        "eps_actual": 1.4,
-                        "eps_estimate": 1.11,
-                        "surprise_pct": 26.1,
+                        "eps_actual": 1.01,
+                        "eps_estimate": 0.56,
+                        "surprise_pct": 79.1,
                         "is_report_date": true
                     },
                     {
@@ -12084,15 +11993,15 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 95.72,
+                "price": 96.34,
                 "currency": "USD",
-                "market_cap": 411778088960.0,
+                "market_cap": 414424170496.0,
                 "beat_rate": 100,
                 "avg_surprise": 4.2,
                 "next_date": "2027-02-09",
-                "days_until": 67,
-                "date_estimate": false,
-                "eps_estimate": 0.608,
+                "days_until": 64,
+                "date_estimate": true,
+                "eps_estimate": 0.607,
                 "rev_estimate": 11310181280.0,
                 "last": {
                     "date": "2026-10-27",
@@ -12100,7 +12009,7 @@
                     "eps_estimate": 0.88,
                     "surprise_pct": 3.3,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 11.0,
                     "revenue": 13380000000.0,
                     "revenue_yoy": 7.4,
@@ -12174,13 +12083,13 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 423.03,
+                "price": 426.53,
                 "currency": "USD",
-                "market_cap": 108932087808.0,
+                "market_cap": 109833355264.0,
                 "beat_rate": 88,
                 "avg_surprise": 16.2,
                 "next_date": "2027-02-09",
-                "days_until": 67,
+                "days_until": 64,
                 "date_estimate": true,
                 "eps_estimate": 3.205,
                 "rev_estimate": 7214406290.0,
@@ -12190,7 +12099,7 @@
                     "eps_estimate": 2.85,
                     "surprise_pct": 6.0,
                     "is_report_date": true,
-                    "days_ago": 32,
+                    "days_ago": 35,
                     "eps_yoy": 22.3,
                     "revenue": 7005000000.0,
                     "revenue_yoy": 8.0,
@@ -12264,13 +12173,13 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 313.33,
+                "price": 310.16,
                 "currency": "USD",
-                "market_cap": 87878967296.0,
+                "market_cap": 86989889536.0,
                 "beat_rate": 75,
                 "avg_surprise": 24.1,
                 "next_date": "2027-02-09",
-                "days_until": 67,
+                "days_until": 64,
                 "date_estimate": true,
                 "eps_estimate": 2.192,
                 "rev_estimate": 4748326220.0,
@@ -12280,7 +12189,7 @@
                     "eps_estimate": 2.17,
                     "surprise_pct": 30.0,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 5.3,
                     "revenue": 4694800000.0,
                     "revenue_yoy": 12.7,
@@ -12355,14 +12264,14 @@
                     "bot",
                     "kandidaat"
                 ],
-                "price": 87.93,
+                "price": 86.32,
                 "currency": "USD",
-                "market_cap": 16950187008.0,
+                "market_cap": 16639828992.0,
                 "beat_rate": 75,
                 "avg_surprise": 9.4,
                 "next_date": "2027-02-09",
-                "days_until": 67,
-                "date_estimate": false,
+                "days_until": 64,
+                "date_estimate": true,
                 "eps_estimate": 0.85,
                 "rev_estimate": 1836092180.0,
                 "last": {
@@ -12371,7 +12280,7 @@
                     "eps_estimate": 1.03,
                     "surprise_pct": 16.1,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 22.7,
                     "revenue": 1966000000.0,
                     "revenue_yoy": 2.6,
@@ -12439,20 +12348,111 @@
                 ]
             },
             {
+                "ticker": "PEP",
+                "name": "Pepsico, Inc.",
+                "sector": "Consumer Defensive",
+                "tags": [
+                    "portfolio",
+                    "mega-cap"
+                ],
+                "price": 137.74,
+                "currency": "USD",
+                "market_cap": 187697152000.0,
+                "beat_rate": 75,
+                "avg_surprise": 27.7,
+                "next_date": "2027-02-10",
+                "days_until": 65,
+                "date_estimate": false,
+                "eps_estimate": 2.24,
+                "rev_estimate": 30423797930.0,
+                "last": {
+                    "date": "2026-10-08",
+                    "eps_actual": 2.34,
+                    "eps_estimate": 2.3,
+                    "surprise_pct": 1.9,
+                    "is_report_date": true,
+                    "days_ago": 60,
+                    "eps_yoy": 2.2,
+                    "revenue": null,
+                    "revenue_yoy": null,
+                    "reaction_pct": null,
+                    "verdict": "INLINE",
+                    "summary": "Eps in lijn (+1.9%)"
+                },
+                "history": [
+                    {
+                        "date": "2025-02-04",
+                        "eps_actual": 1.96,
+                        "eps_estimate": 1.94,
+                        "surprise_pct": 90.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-04-24",
+                        "eps_actual": 1.48,
+                        "eps_estimate": 1.49,
+                        "surprise_pct": -77.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-07-17",
+                        "eps_actual": 2.12,
+                        "eps_estimate": 2.03,
+                        "surprise_pct": 4.5,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-10-09",
+                        "eps_actual": 2.29,
+                        "eps_estimate": 2.26,
+                        "surprise_pct": 133.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-02-03",
+                        "eps_actual": 2.26,
+                        "eps_estimate": 2.24,
+                        "surprise_pct": 102.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-04-16",
+                        "eps_actual": 1.61,
+                        "eps_estimate": 1.55,
+                        "surprise_pct": 3.8,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-07-09",
+                        "eps_actual": 2.2,
+                        "eps_estimate": 2.21,
+                        "surprise_pct": -37.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-10-08",
+                        "eps_actual": 2.34,
+                        "eps_estimate": 2.3,
+                        "surprise_pct": 1.9,
+                        "is_report_date": true
+                    }
+                ]
+            },
+            {
                 "ticker": "APP",
                 "name": "Applovin Corporation",
                 "sector": "Communication Services",
                 "tags": [
                     "watchlist"
                 ],
-                "price": 387.49,
+                "price": 405.22,
                 "currency": "USD",
-                "market_cap": 128383991808.0,
+                "market_cap": 134258335744.0,
                 "beat_rate": 100,
-                "avg_surprise": 20.7,
+                "avg_surprise": 15.1,
                 "next_date": "2027-02-10",
-                "days_until": 68,
-                "date_estimate": false,
+                "days_until": 65,
+                "date_estimate": true,
                 "eps_estimate": 5.154,
                 "rev_estimate": 2385913770.0,
                 "last": {
@@ -12461,8 +12461,8 @@
                     "eps_estimate": 4.03,
                     "surprise_pct": 6.7,
                     "is_report_date": true,
-                    "days_ago": 30,
-                    "eps_yoy": 68.6,
+                    "days_ago": 33,
+                    "eps_yoy": 75.5,
                     "revenue": 2184815000.0,
                     "revenue_yoy": 55.5,
                     "reaction_pct": 31.0,
@@ -12472,16 +12472,16 @@
                 "history": [
                     {
                         "date": "2025-02-12",
-                        "eps_actual": 2.07,
-                        "eps_estimate": 1.83,
-                        "surprise_pct": 13.3,
+                        "eps_actual": 1.73,
+                        "eps_estimate": 1.26,
+                        "surprise_pct": 37.5,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-05-07",
-                        "eps_actual": 2.38,
-                        "eps_estimate": 1.96,
-                        "surprise_pct": 21.8,
+                        "eps_actual": 1.67,
+                        "eps_estimate": 1.44,
+                        "surprise_pct": 15.8,
                         "is_report_date": true
                     },
                     {
@@ -12493,23 +12493,23 @@
                     },
                     {
                         "date": "2025-11-05",
-                        "eps_actual": 2.55,
-                        "eps_estimate": 2.53,
-                        "surprise_pct": 64.0,
+                        "eps_actual": 2.45,
+                        "eps_estimate": 2.39,
+                        "surprise_pct": 2.6,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-02-11",
-                        "eps_actual": 3.48,
-                        "eps_estimate": 3.11,
-                        "surprise_pct": 11.9,
+                        "eps_actual": 3.24,
+                        "eps_estimate": 2.94,
+                        "surprise_pct": 10.1,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-05-06",
-                        "eps_actual": 3.76,
-                        "eps_estimate": 3.64,
-                        "surprise_pct": 3.5,
+                        "eps_actual": 3.56,
+                        "eps_estimate": 3.44,
+                        "surprise_pct": 3.4,
                         "is_report_date": true
                     },
                     {
@@ -12535,23 +12535,23 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 91.07,
+                "price": 91.58,
                 "currency": "USD",
-                "market_cap": 73042575360.0,
+                "market_cap": 73451618304.0,
                 "beat_rate": 50,
-                "avg_surprise": -1.3,
+                "avg_surprise": -1.0,
                 "next_date": "2027-02-10",
-                "days_until": 68,
-                "date_estimate": false,
-                "eps_estimate": 0.776,
-                "rev_estimate": 4700916280.0,
+                "days_until": 65,
+                "date_estimate": true,
+                "eps_estimate": 0.775,
+                "rev_estimate": 4699443940.0,
                 "last": {
                     "date": "2026-10-28",
                     "eps_actual": 0.97,
                     "eps_estimate": 0.93,
                     "surprise_pct": 4.7,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 14.1,
                     "revenue": 5121290000.0,
                     "revenue_yoy": 8.8,
@@ -12571,14 +12571,14 @@
                         "date": "2025-04-23",
                         "eps_actual": 0.62,
                         "eps_estimate": 0.66,
-                        "surprise_pct": -5.2,
+                        "surprise_pct": -5.6,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-07-23",
                         "eps_actual": 0.78,
                         "eps_estimate": 0.78,
-                        "surprise_pct": -28.0,
+                        "surprise_pct": -25.0,
                         "is_report_date": true
                     },
                     {
@@ -12592,7 +12592,7 @@
                         "date": "2026-02-04",
                         "eps_actual": 0.71,
                         "eps_estimate": 0.72,
-                        "surprise_pct": -2.1,
+                        "surprise_pct": -1.9,
                         "is_report_date": true
                     },
                     {
@@ -12625,23 +12625,23 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 69.06,
+                "price": 68.41,
                 "currency": "USD",
-                "market_cap": 62187925504.0,
-                "beat_rate": 88,
-                "avg_surprise": 27.2,
+                "market_cap": 61598105600.0,
+                "beat_rate": 75,
+                "avg_surprise": 24.8,
                 "next_date": "2027-02-10",
-                "days_until": 68,
+                "days_until": 65,
                 "date_estimate": true,
                 "eps_estimate": 0.647,
-                "rev_estimate": 1516141530.0,
+                "rev_estimate": 1516088890.0,
                 "last": {
                     "date": "2026-10-27",
                     "eps_actual": 0.51,
                     "eps_estimate": 0.55,
                     "surprise_pct": -8.1,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": -16.4,
                     "revenue": 1424000000.0,
                     "revenue_yoy": 11.8,
@@ -12659,9 +12659,9 @@
                     },
                     {
                         "date": "2025-04-30",
-                        "eps_actual": 0.44,
-                        "eps_estimate": 0.37,
-                        "surprise_pct": 19.8,
+                        "eps_actual": 0.37,
+                        "eps_estimate": 0.33,
+                        "surprise_pct": 13.5,
                         "is_report_date": true
                     },
                     {
@@ -12680,16 +12680,16 @@
                     },
                     {
                         "date": "2026-02-10",
-                        "eps_actual": 0.73,
-                        "eps_estimate": 0.68,
-                        "surprise_pct": 6.3,
+                        "eps_actual": 0.66,
+                        "eps_estimate": 0.64,
+                        "surprise_pct": 3.8,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-04-28",
-                        "eps_actual": 0.47,
-                        "eps_estimate": 0.43,
-                        "surprise_pct": 8.6,
+                        "eps_actual": 0.38,
+                        "eps_estimate": 0.39,
+                        "surprise_pct": -2.0,
                         "is_report_date": true
                     },
                     {
@@ -12715,23 +12715,23 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 25.8,
+                "price": 25.98,
                 "currency": "USD",
-                "market_cap": 17919488000.0,
+                "market_cap": 18047981568.0,
                 "beat_rate": 100,
                 "avg_surprise": 80.6,
                 "next_date": "2027-02-10",
-                "days_until": 68,
+                "days_until": 65,
                 "date_estimate": false,
                 "eps_estimate": 0.25,
-                "rev_estimate": 1568504520.0,
+                "rev_estimate": 1563731390.0,
                 "last": {
                     "date": "2026-11-04",
                     "eps_actual": 0.1,
                     "eps_estimate": 0.09,
                     "surprise_pct": 7.1,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": -56.5,
                     "revenue": 1347000000.0,
                     "revenue_yoy": 1.2,
@@ -12805,23 +12805,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 284.64,
+                "price": 287.53,
                 "currency": "USD",
-                "market_cap": 200894578688.0,
+                "market_cap": 202934288384.0,
                 "beat_rate": 62,
                 "avg_surprise": 6.2,
                 "next_date": "2027-02-11",
-                "days_until": 69,
+                "days_until": 66,
                 "date_estimate": true,
-                "eps_estimate": 3.171,
-                "rev_estimate": 7082194890.0,
+                "eps_estimate": 3.173,
+                "rev_estimate": 7084766890.0,
                 "last": {
                     "date": "2026-11-04",
                     "eps_actual": 3.57,
                     "eps_estimate": 3.38,
                     "surprise_pct": 5.6,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": 10.9,
                     "revenue": 7156000000.0,
                     "revenue_yoy": 1.1,
@@ -12895,13 +12895,13 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 258.23,
+                "price": 257.61,
                 "currency": "USD",
-                "market_cap": 30619443200.0,
+                "market_cap": 30545924096.0,
                 "beat_rate": 100,
                 "avg_surprise": 13.4,
                 "next_date": "2027-02-11",
-                "days_until": 69,
+                "days_until": 66,
                 "date_estimate": true,
                 "eps_estimate": 4.303,
                 "rev_estimate": 3730130250.0,
@@ -12911,7 +12911,7 @@
                     "eps_estimate": 8.89,
                     "surprise_pct": 5.7,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": 24.0,
                     "revenue": 4938000000.0,
                     "revenue_yoy": 11.9,
@@ -12986,13 +12986,13 @@
                     "bot",
                     "kandidaat"
                 ],
-                "price": 192.37,
+                "price": 191.55,
                 "currency": "USD",
-                "market_cap": 16220913664.0,
+                "market_cap": 16151770112.0,
                 "beat_rate": 75,
                 "avg_surprise": 3.4,
                 "next_date": "2027-02-16",
-                "days_until": 74,
+                "days_until": 71,
                 "date_estimate": true,
                 "eps_estimate": 2.318,
                 "rev_estimate": 1124945820.0,
@@ -13002,13 +13002,13 @@
                     "eps_estimate": 2.51,
                     "surprise_pct": 3.7,
                     "is_report_date": true,
-                    "days_ago": 43,
+                    "days_ago": 46,
                     "eps_yoy": 13.0,
-                    "revenue": 1172600000.0,
-                    "revenue_yoy": 9.6,
-                    "reaction_pct": 1.4,
+                    "revenue": null,
+                    "revenue_yoy": null,
+                    "reaction_pct": null,
                     "verdict": "BEAT",
-                    "summary": "Eps +3.7% boven verwachting, omzetgroei +9.6% j-o-j, markt beloond (+1.4% dag erna)"
+                    "summary": "Eps +3.7% boven verwachting"
                 },
                 "history": [
                     {
@@ -13068,6 +13068,96 @@
                         "is_report_date": true
                     }
                 ]
+            },
+            {
+                "ticker": "WMT",
+                "name": "Walmart Inc.",
+                "sector": "Consumer Defensive",
+                "tags": [
+                    "mega-cap"
+                ],
+                "price": 126.49,
+                "currency": "USD",
+                "market_cap": 1001607266304.0,
+                "beat_rate": 88,
+                "avg_surprise": 4.4,
+                "next_date": "2027-02-18",
+                "days_until": 73,
+                "date_estimate": false,
+                "eps_estimate": 0.775,
+                "rev_estimate": 200291962810.0,
+                "last": {
+                    "date": "2026-11-19",
+                    "eps_actual": 0.65,
+                    "eps_estimate": 0.64,
+                    "surprise_pct": 2.2,
+                    "is_report_date": true,
+                    "days_ago": 18,
+                    "eps_yoy": 4.8,
+                    "revenue": 187937000000.0,
+                    "revenue_yoy": 5.9,
+                    "reaction_pct": 1.5,
+                    "verdict": "BEAT",
+                    "summary": "Eps +2.2% boven verwachting, omzetgroei +5.9% j-o-j, markt beloond (+1.5% dag erna)"
+                },
+                "history": [
+                    {
+                        "date": "2025-02-20",
+                        "eps_actual": 0.66,
+                        "eps_estimate": 0.65,
+                        "surprise_pct": 2.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-05-15",
+                        "eps_actual": 0.61,
+                        "eps_estimate": 0.58,
+                        "surprise_pct": 5.6,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-08-21",
+                        "eps_actual": 0.68,
+                        "eps_estimate": 0.74,
+                        "surprise_pct": -8.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2025-11-20",
+                        "eps_actual": 0.62,
+                        "eps_estimate": 0.6,
+                        "surprise_pct": 3.1,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-02-19",
+                        "eps_actual": 0.74,
+                        "eps_estimate": 0.73,
+                        "surprise_pct": 1.8,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-05-21",
+                        "eps_actual": 0.66,
+                        "eps_estimate": 0.66,
+                        "surprise_pct": 19.0,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-08-20",
+                        "eps_actual": 0.81,
+                        "eps_estimate": 0.74,
+                        "surprise_pct": 9.3,
+                        "is_report_date": true
+                    },
+                    {
+                        "date": "2026-11-19",
+                        "eps_actual": 0.65,
+                        "eps_estimate": 0.64,
+                        "surprise_pct": 2.2,
+                        "is_report_date": true
+                    }
+                ]
             }
         ],
         "reported": [
@@ -13078,23 +13168,23 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 30.45,
+                "price": 30.13,
                 "currency": "USD",
-                "market_cap": 13972416512.0,
+                "market_cap": 13825580032.0,
                 "beat_rate": 50,
                 "avg_surprise": -20.7,
                 "next_date": "2027-03-03",
-                "days_until": 89,
+                "days_until": 86,
                 "date_estimate": true,
                 "eps_estimate": 0.508,
-                "rev_estimate": 1052290780.0,
+                "rev_estimate": 1051641230.0,
                 "last": {
                     "date": "2026-12-03",
                     "eps_actual": 0.48,
                     "eps_estimate": 0.46,
                     "surprise_pct": 3.8,
                     "is_report_date": true,
-                    "days_ago": 1,
+                    "days_ago": 4,
                     "eps_yoy": 2.1,
                     "revenue": 911000000.0,
                     "revenue_yoy": -1.4,
@@ -13168,23 +13258,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 180.23,
+                "price": 181.68,
                 "currency": "USD",
-                "market_cap": 143463071744.0,
+                "market_cap": 144617275392.0,
                 "beat_rate": 100,
                 "avg_surprise": 38.2,
                 "next_date": "2027-02-24",
-                "days_until": 82,
+                "days_until": 79,
                 "date_estimate": true,
                 "eps_estimate": 3.447,
-                "rev_estimate": 12234692670.0,
+                "rev_estimate": 12229169570.0,
                 "last": {
                     "date": "2026-12-02",
                     "eps_actual": 4.14,
                     "eps_estimate": 3.45,
                     "surprise_pct": 20.1,
                     "is_report_date": true,
-                    "days_ago": 2,
+                    "days_ago": 5,
                     "eps_yoy": 27.4,
                     "revenue": 11345000000.0,
                     "revenue_yoy": 10.8,
@@ -13258,13 +13348,13 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 105.61,
+                "price": 106.34,
                 "currency": "USD",
-                "market_cap": 22037884928.0,
+                "market_cap": 22190215168.0,
                 "beat_rate": 100,
                 "avg_surprise": 6.1,
                 "next_date": "2027-03-02",
-                "days_until": 88,
+                "days_until": 85,
                 "date_estimate": true,
                 "eps_estimate": 2.653,
                 "rev_estimate": 14264349590.0,
@@ -13274,7 +13364,7 @@
                     "eps_estimate": 1.49,
                     "surprise_pct": 8.6,
                     "is_report_date": true,
-                    "days_ago": 10,
+                    "days_ago": 13,
                     "eps_yoy": 15.7,
                     "revenue": 9779000000.0,
                     "revenue_yoy": 3.6,
@@ -13348,13 +13438,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 126.76,
+                "price": 126.49,
                 "currency": "USD",
-                "market_cap": 1003745312768.0,
+                "market_cap": 1001607266304.0,
                 "beat_rate": 88,
                 "avg_surprise": 4.4,
                 "next_date": "2027-02-18",
-                "days_until": 76,
+                "days_until": 73,
                 "date_estimate": false,
                 "eps_estimate": 0.775,
                 "rev_estimate": 200291962810.0,
@@ -13364,13 +13454,13 @@
                     "eps_estimate": 0.64,
                     "surprise_pct": 2.2,
                     "is_report_date": true,
-                    "days_ago": 15,
+                    "days_ago": 18,
                     "eps_yoy": 4.8,
-                    "revenue": null,
-                    "revenue_yoy": null,
+                    "revenue": 187937000000.0,
+                    "revenue_yoy": 5.9,
                     "reaction_pct": 1.5,
                     "verdict": "BEAT",
-                    "summary": "Eps +2.2% boven verwachting, markt beloond (+1.5% dag erna)"
+                    "summary": "Eps +2.2% boven verwachting, omzetgroei +5.9% j-o-j, markt beloond (+1.5% dag erna)"
                 },
                 "history": [
                     {
@@ -13439,14 +13529,14 @@
                     "watchlist",
                     "mega-cap"
                 ],
-                "price": 138.81,
+                "price": 130.51,
                 "currency": "USD",
-                "market_cap": 3351845011456.0,
+                "market_cap": 3151427272704.0,
                 "beat_rate": 100,
                 "avg_surprise": 5.8,
                 "next_date": "2027-02-24",
-                "days_until": 82,
-                "date_estimate": false,
+                "days_until": 79,
+                "date_estimate": true,
                 "eps_estimate": 2.88,
                 "rev_estimate": 130826074070.0,
                 "last": {
@@ -13455,13 +13545,13 @@
                     "eps_estimate": 2.48,
                     "surprise_pct": 8.3,
                     "is_report_date": true,
-                    "days_ago": 17,
+                    "days_ago": 20,
                     "eps_yoy": 106.2,
-                    "revenue": null,
-                    "revenue_yoy": null,
+                    "revenue": 96221000000.0,
+                    "revenue_yoy": 105.9,
                     "reaction_pct": -2.9,
                     "verdict": "BEAT",
-                    "summary": "Eps +8.3% boven verwachting, markt afgestraft (-2.9% dag erna)"
+                    "summary": "Eps +8.3% boven verwachting, omzetgroei +105.9% j-o-j, markt afgestraft (-2.9% dag erna)"
                 },
                 "history": [
                     {
@@ -13529,13 +13619,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 581.95,
+                "price": 575.17,
                 "currency": "USD",
-                "market_cap": 1236364034048.0,
+                "market_cap": 1221959745536.0,
                 "beat_rate": 62,
                 "avg_surprise": 9.6,
                 "next_date": "2027-03-01",
-                "days_until": 87,
+                "days_until": 84,
                 "date_estimate": true,
                 "eps_estimate": 5.439,
                 "rev_estimate": 107527000000.0,
@@ -13545,7 +13635,7 @@
                     "eps_estimate": 6.14,
                     "surprise_pct": -3.2,
                     "is_report_date": true,
-                    "days_ago": 27,
+                    "days_ago": 30,
                     "eps_yoy": -5.0,
                     "revenue": 117593000000.0,
                     "revenue_yoy": null,
@@ -13619,13 +13709,13 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 258.23,
+                "price": 257.61,
                 "currency": "USD",
-                "market_cap": 30619443200.0,
+                "market_cap": 30545924096.0,
                 "beat_rate": 100,
                 "avg_surprise": 13.4,
                 "next_date": "2027-02-11",
-                "days_until": 69,
+                "days_until": 66,
                 "date_estimate": true,
                 "eps_estimate": 4.303,
                 "rev_estimate": 3730130250.0,
@@ -13635,7 +13725,7 @@
                     "eps_estimate": 8.89,
                     "surprise_pct": 5.7,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": 24.0,
                     "revenue": 4938000000.0,
                     "revenue_yoy": 11.9,
@@ -13709,23 +13799,23 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 25.8,
+                "price": 25.98,
                 "currency": "USD",
-                "market_cap": 17919488000.0,
+                "market_cap": 18047981568.0,
                 "beat_rate": 100,
                 "avg_surprise": 80.6,
                 "next_date": "2027-02-10",
-                "days_until": 68,
+                "days_until": 65,
                 "date_estimate": false,
                 "eps_estimate": 0.25,
-                "rev_estimate": 1568504520.0,
+                "rev_estimate": 1563731390.0,
                 "last": {
                     "date": "2026-11-04",
                     "eps_actual": 0.1,
                     "eps_estimate": 0.09,
                     "surprise_pct": 7.1,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": -56.5,
                     "revenue": 1347000000.0,
                     "revenue_yoy": 1.2,
@@ -13799,14 +13889,14 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 166.98,
+                "price": 162.97,
                 "currency": "USD",
-                "market_cap": 91605229568.0,
+                "market_cap": 89405341696.0,
                 "beat_rate": 100,
                 "avg_surprise": 25.9,
                 "next_date": "2027-02-02",
-                "days_until": 60,
-                "date_estimate": false,
+                "days_until": 57,
+                "date_estimate": true,
                 "eps_estimate": 1.62,
                 "rev_estimate": 4592465410.0,
                 "last": {
@@ -13815,13 +13905,13 @@
                     "eps_estimate": 1.85,
                     "surprise_pct": 48.0,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": 14.8,
                     "revenue": 5201000000.0,
-                    "revenue_yoy": 7.1,
+                    "revenue_yoy": 14.2,
                     "reaction_pct": -4.6,
                     "verdict": "BEAT",
-                    "summary": "Eps +48.0% boven verwachting, omzetgroei +7.1% j-o-j, markt afgestraft (-4.6% dag erna)"
+                    "summary": "Eps +48.0% boven verwachting, omzetgroei +14.2% j-o-j, markt afgestraft (-4.6% dag erna)"
                 },
                 "history": [
                     {
@@ -13889,13 +13979,13 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 45.38,
+                "price": 44.68,
                 "currency": "USD",
-                "market_cap": 20958558208.0,
+                "market_cap": 20635265024.0,
                 "beat_rate": 50,
                 "avg_surprise": -31.1,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": true,
                 "eps_estimate": 0.799,
                 "rev_estimate": 5639703250.0,
@@ -13905,7 +13995,7 @@
                     "eps_estimate": 0.98,
                     "surprise_pct": -3.0,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": -5.0,
                     "revenue": 6129000000.0,
                     "revenue_yoy": 6.7,
@@ -13979,14 +14069,14 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 387.49,
+                "price": 405.22,
                 "currency": "USD",
-                "market_cap": 128383991808.0,
+                "market_cap": 134258335744.0,
                 "beat_rate": 100,
-                "avg_surprise": 20.7,
+                "avg_surprise": 15.1,
                 "next_date": "2027-02-10",
-                "days_until": 68,
-                "date_estimate": false,
+                "days_until": 65,
+                "date_estimate": true,
                 "eps_estimate": 5.154,
                 "rev_estimate": 2385913770.0,
                 "last": {
@@ -13995,8 +14085,8 @@
                     "eps_estimate": 4.03,
                     "surprise_pct": 6.7,
                     "is_report_date": true,
-                    "days_ago": 30,
-                    "eps_yoy": 68.6,
+                    "days_ago": 33,
+                    "eps_yoy": 75.5,
                     "revenue": 2184815000.0,
                     "revenue_yoy": 55.5,
                     "reaction_pct": 31.0,
@@ -14006,16 +14096,16 @@
                 "history": [
                     {
                         "date": "2025-02-12",
-                        "eps_actual": 2.07,
-                        "eps_estimate": 1.83,
-                        "surprise_pct": 13.3,
+                        "eps_actual": 1.73,
+                        "eps_estimate": 1.26,
+                        "surprise_pct": 37.5,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-05-07",
-                        "eps_actual": 2.38,
-                        "eps_estimate": 1.96,
-                        "surprise_pct": 21.8,
+                        "eps_actual": 1.67,
+                        "eps_estimate": 1.44,
+                        "surprise_pct": 15.8,
                         "is_report_date": true
                     },
                     {
@@ -14027,23 +14117,23 @@
                     },
                     {
                         "date": "2025-11-05",
-                        "eps_actual": 2.55,
-                        "eps_estimate": 2.53,
-                        "surprise_pct": 64.0,
+                        "eps_actual": 2.45,
+                        "eps_estimate": 2.39,
+                        "surprise_pct": 2.6,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-02-11",
-                        "eps_actual": 3.48,
-                        "eps_estimate": 3.11,
-                        "surprise_pct": 11.9,
+                        "eps_actual": 3.24,
+                        "eps_estimate": 2.94,
+                        "surprise_pct": 10.1,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-05-06",
-                        "eps_actual": 3.76,
-                        "eps_estimate": 3.64,
-                        "surprise_pct": 3.5,
+                        "eps_actual": 3.56,
+                        "eps_estimate": 3.44,
+                        "surprise_pct": 3.4,
                         "is_report_date": true
                     },
                     {
@@ -14069,14 +14159,14 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 1479.54,
+                "price": 1477.45,
                 "currency": "USD",
-                "market_cap": 75007942656.0,
-                "beat_rate": 38,
-                "avg_surprise": 7.2,
+                "market_cap": 74901987328.0,
+                "beat_rate": 50,
+                "avg_surprise": 11.3,
                 "next_date": "2027-02-25",
-                "days_until": 83,
-                "date_estimate": false,
+                "days_until": 80,
+                "date_estimate": true,
                 "eps_estimate": 10.027,
                 "rev_estimate": 11963913140.0,
                 "last": {
@@ -14085,7 +14175,7 @@
                     "eps_estimate": 9.27,
                     "surprise_pct": -4.8,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": 6.1,
                     "revenue": 10750000000.0,
                     "revenue_yoy": 45.1,
@@ -14104,36 +14194,36 @@
                     {
                         "date": "2025-05-07",
                         "eps_actual": 9.74,
-                        "eps_estimate": 7.99,
-                        "surprise_pct": 21.9,
+                        "eps_estimate": 8.27,
+                        "surprise_pct": 17.8,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-08-04",
                         "eps_actual": 10.31,
-                        "eps_estimate": 11.75,
-                        "surprise_pct": -12.2,
+                        "eps_estimate": 11.89,
+                        "surprise_pct": -13.3,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-10-28",
                         "eps_actual": 8.32,
-                        "eps_estimate": 9.37,
-                        "surprise_pct": -11.2,
+                        "eps_estimate": 9.3,
+                        "surprise_pct": -10.5,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-02-24",
                         "eps_actual": 11.03,
-                        "eps_estimate": 11.43,
-                        "surprise_pct": -3.5,
+                        "eps_estimate": 11.44,
+                        "surprise_pct": -3.6,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-05-07",
                         "eps_actual": 8.23,
-                        "eps_estimate": 8.47,
-                        "surprise_pct": -2.9,
+                        "eps_estimate": 8.2,
+                        "surprise_pct": 35.0,
                         "is_report_date": true
                     },
                     {
@@ -14159,23 +14249,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 284.64,
+                "price": 287.53,
                 "currency": "USD",
-                "market_cap": 200894578688.0,
+                "market_cap": 202934288384.0,
                 "beat_rate": 62,
                 "avg_surprise": 6.2,
                 "next_date": "2027-02-11",
-                "days_until": 69,
+                "days_until": 66,
                 "date_estimate": true,
-                "eps_estimate": 3.171,
-                "rev_estimate": 7082194890.0,
+                "eps_estimate": 3.173,
+                "rev_estimate": 7084766890.0,
                 "last": {
                     "date": "2026-11-04",
                     "eps_actual": 3.57,
                     "eps_estimate": 3.38,
                     "surprise_pct": 5.6,
                     "is_report_date": true,
-                    "days_ago": 30,
+                    "days_ago": 33,
                     "eps_yoy": 10.9,
                     "revenue": 7156000000.0,
                     "revenue_yoy": 1.1,
@@ -14250,13 +14340,13 @@
                     "watchlist",
                     "mega-cap"
                 ],
-                "price": 451.14,
+                "price": 427.73,
                 "currency": "USD",
-                "market_cap": 746666328064.0,
+                "market_cap": 707921248256.0,
                 "beat_rate": 88,
                 "avg_surprise": 8.9,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": true,
                 "eps_estimate": 2.931,
                 "rev_estimate": 17056738549.0,
@@ -14266,7 +14356,7 @@
                     "eps_estimate": 1.95,
                     "surprise_pct": 7.4,
                     "is_report_date": true,
-                    "days_ago": 31,
+                    "days_ago": 34,
                     "eps_yoy": 74.2,
                     "revenue": 13377000000.0,
                     "revenue_yoy": 44.7,
@@ -14340,13 +14430,13 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 423.03,
+                "price": 426.53,
                 "currency": "USD",
-                "market_cap": 108932087808.0,
+                "market_cap": 109833355264.0,
                 "beat_rate": 88,
                 "avg_surprise": 16.2,
                 "next_date": "2027-02-09",
-                "days_until": 67,
+                "days_until": 64,
                 "date_estimate": true,
                 "eps_estimate": 3.205,
                 "rev_estimate": 7214406290.0,
@@ -14356,7 +14446,7 @@
                     "eps_estimate": 2.85,
                     "surprise_pct": 6.0,
                     "is_report_date": true,
-                    "days_ago": 32,
+                    "days_ago": 35,
                     "eps_yoy": 22.3,
                     "revenue": 7005000000.0,
                     "revenue_yoy": 8.0,
@@ -14430,13 +14520,13 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 114.03,
+                "price": 113.82,
                 "currency": "USD",
-                "market_cap": 41316540416.0,
+                "market_cap": 41240453120.0,
                 "beat_rate": 100,
                 "avg_surprise": 62.8,
                 "next_date": "2027-02-03",
-                "days_until": 61,
+                "days_until": 58,
                 "date_estimate": false,
                 "eps_estimate": 1.218,
                 "rev_estimate": 4493921730.0,
@@ -14446,7 +14536,7 @@
                     "eps_estimate": 0.51,
                     "surprise_pct": 41.9,
                     "is_report_date": true,
-                    "days_ago": 32,
+                    "days_ago": 35,
                     "eps_yoy": 125.0,
                     "revenue": 3715000000.0,
                     "revenue_yoy": 6.7,
@@ -14521,13 +14611,13 @@
                     "watchlist",
                     "mega-cap"
                 ],
-                "price": 177.92,
+                "price": 177.19,
                 "currency": "USD",
-                "market_cap": 428697812992.0,
+                "market_cap": 426938892288.0,
                 "beat_rate": 100,
                 "avg_surprise": 28.7,
                 "next_date": "2027-02-01",
-                "days_until": 59,
+                "days_until": 56,
                 "date_estimate": true,
                 "eps_estimate": 0.523,
                 "rev_estimate": 2674889040.0,
@@ -14537,7 +14627,7 @@
                     "eps_estimate": 0.41,
                     "surprise_pct": 8.4,
                     "is_report_date": true,
-                    "days_ago": 32,
+                    "days_ago": 35,
                     "eps_yoy": 109.5,
                     "revenue": 2313411000.0,
                     "revenue_yoy": 95.9,
@@ -14612,14 +14702,14 @@
                     "watchlist",
                     "mega-cap"
                 ],
-                "price": 345.87,
+                "price": 346.37,
                 "currency": "USD",
-                "market_cap": 5026245771264.0,
+                "market_cap": 5033366126592.0,
                 "beat_rate": 100,
-                "avg_surprise": 5.0,
+                "avg_surprise": 5.1,
                 "next_date": "2027-01-28",
-                "days_until": 55,
-                "date_estimate": false,
+                "days_until": 52,
+                "date_estimate": true,
                 "eps_estimate": 2.911,
                 "rev_estimate": 156429989490.0,
                 "last": {
@@ -14628,7 +14718,7 @@
                     "eps_estimate": 1.98,
                     "surprise_pct": 5.8,
                     "is_report_date": true,
-                    "days_ago": 32,
+                    "days_ago": 35,
                     "eps_yoy": 13.5,
                     "revenue": 114477000000.0,
                     "revenue_yoy": 11.7,
@@ -14640,8 +14730,8 @@
                     {
                         "date": "2025-01-30",
                         "eps_actual": 2.4,
-                        "eps_estimate": 2.35,
-                        "surprise_pct": 2.3,
+                        "eps_estimate": 2.34,
+                        "surprise_pct": 2.5,
                         "is_report_date": true
                     },
                     {
@@ -14655,7 +14745,7 @@
                         "date": "2025-07-31",
                         "eps_actual": 1.57,
                         "eps_estimate": 1.43,
-                        "surprise_pct": 9.5,
+                        "surprise_pct": 10.1,
                         "is_report_date": true
                     },
                     {
@@ -14669,7 +14759,7 @@
                         "date": "2026-01-29",
                         "eps_actual": 2.84,
                         "eps_estimate": 2.67,
-                        "surprise_pct": 6.2,
+                        "surprise_pct": 6.3,
                         "is_report_date": true
                     },
                     {
@@ -14702,14 +14792,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 289.55,
+                "price": 290.68,
                 "currency": "USD",
-                "market_cap": 511813255168.0,
+                "market_cap": 513810694144.0,
                 "beat_rate": 88,
                 "avg_surprise": 24.8,
                 "next_date": "2027-02-03",
-                "days_until": 61,
-                "date_estimate": false,
+                "days_until": 58,
+                "date_estimate": true,
                 "eps_estimate": 3.883,
                 "rev_estimate": 18402925730.0,
                 "last": {
@@ -14718,7 +14808,7 @@
                     "eps_estimate": 3.76,
                     "surprise_pct": 147.0,
                     "is_report_date": true,
-                    "days_ago": 35,
+                    "days_ago": 38,
                     "eps_yoy": 105.4,
                     "revenue": 17404000000.0,
                     "revenue_yoy": 10.3,
@@ -14792,14 +14882,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 162.3,
+                "price": 162.94,
                 "currency": "USD",
-                "market_cap": 662057844736.0,
+                "market_cap": 664648089600.0,
                 "beat_rate": 88,
                 "avg_surprise": 44.1,
                 "next_date": "2027-01-29",
-                "days_until": 56,
-                "date_estimate": false,
+                "days_until": 53,
+                "date_estimate": true,
                 "eps_estimate": 4.095,
                 "rev_estimate": 123400686720.0,
                 "last": {
@@ -14808,7 +14898,7 @@
                     "eps_estimate": 4.03,
                     "surprise_pct": 4.9,
                     "is_report_date": true,
-                    "days_ago": 35,
+                    "days_ago": 38,
                     "eps_yoy": 125.0,
                     "revenue": 110503000000.0,
                     "revenue_yoy": 32.6,
@@ -14882,23 +14972,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 212.31,
+                "price": 213.08,
                 "currency": "USD",
-                "market_cap": 414270652416.0,
+                "market_cap": 415773130752.0,
                 "beat_rate": 88,
                 "avg_surprise": 25.9,
                 "next_date": "2027-01-29",
-                "days_until": 56,
+                "days_until": 53,
                 "date_estimate": true,
-                "eps_estimate": 5.578,
-                "rev_estimate": 66191096950.0,
+                "eps_estimate": 5.635,
+                "rev_estimate": 66562815409.0,
                 "last": {
                     "date": "2026-10-30",
                     "eps_actual": 5.28,
                     "eps_estimate": 4.87,
                     "surprise_pct": 8.5,
                     "is_report_date": true,
-                    "days_ago": 35,
+                    "days_ago": 38,
                     "eps_yoy": 185.4,
                     "revenue": 65237000000.0,
                     "revenue_yoy": 35.4,
@@ -14973,14 +15063,14 @@
                     "bot",
                     "kandidaat"
                 ],
-                "price": 186.44,
+                "price": 186.11,
                 "currency": "USD",
-                "market_cap": 14078353408.0,
+                "market_cap": 14053419008.0,
                 "beat_rate": 75,
                 "avg_surprise": -8.1,
                 "next_date": "2027-02-03",
-                "days_until": 61,
-                "date_estimate": false,
+                "days_until": 58,
+                "date_estimate": true,
                 "eps_estimate": 2.406,
                 "rev_estimate": 2289639670.0,
                 "last": {
@@ -14989,7 +15079,7 @@
                     "eps_estimate": 2.32,
                     "surprise_pct": 4.1,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 2.1,
                     "revenue": 2331500000.0,
                     "revenue_yoy": 5.2,
@@ -15063,14 +15153,14 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 79.28,
+                "price": 79.21,
                 "currency": "USD",
-                "market_cap": 131877273600.0,
+                "market_cap": 131760840704.0,
                 "beat_rate": 75,
                 "avg_surprise": -5.9,
                 "next_date": "2027-01-28",
-                "days_until": 55,
-                "date_estimate": false,
+                "days_until": 52,
+                "date_estimate": true,
                 "eps_estimate": 1.384,
                 "rev_estimate": 5181245500.0,
                 "last": {
@@ -15079,7 +15169,7 @@
                     "eps_estimate": 1.51,
                     "surprise_pct": 91.0,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 4.8,
                     "revenue": 5441000000.0,
                     "revenue_yoy": 3.6,
@@ -15153,13 +15243,13 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 149.66,
+                "price": 145.41,
                 "currency": "USD",
-                "market_cap": 16085629952.0,
-                "beat_rate": 50,
-                "avg_surprise": -10.8,
+                "market_cap": 15628834816.0,
+                "beat_rate": 62,
+                "avg_surprise": 10.2,
                 "next_date": "2027-02-23",
-                "days_until": 81,
+                "days_until": 78,
                 "date_estimate": true,
                 "eps_estimate": 5.251,
                 "rev_estimate": 1438562880.0,
@@ -15169,7 +15259,7 @@
                     "eps_estimate": 4.64,
                     "surprise_pct": 14.3,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 25.0,
                     "revenue": 1230936000.0,
                     "revenue_yoy": -22.8,
@@ -15181,8 +15271,8 @@
                     {
                         "date": "2025-02-25",
                         "eps_actual": 3.65,
-                        "eps_estimate": 4.73,
-                        "surprise_pct": -22.8,
+                        "eps_estimate": 4.69,
+                        "surprise_pct": -22.1,
                         "is_report_date": true
                     },
                     {
@@ -15195,29 +15285,29 @@
                     {
                         "date": "2025-07-31",
                         "eps_actual": 3.18,
-                        "eps_estimate": 2.68,
-                        "surprise_pct": 18.8,
+                        "eps_estimate": 2.62,
+                        "surprise_pct": 21.3,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-10-30",
                         "eps_actual": 4.24,
-                        "eps_estimate": 4.29,
-                        "surprise_pct": -113.0,
+                        "eps_estimate": 4.22,
+                        "surprise_pct": 51.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-02-24",
                         "eps_actual": 4.84,
-                        "eps_estimate": 5.24,
-                        "surprise_pct": -7.6,
+                        "eps_estimate": 5.17,
+                        "surprise_pct": -6.3,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-04-30",
                         "eps_actual": 3.22,
-                        "eps_estimate": 2.96,
-                        "surprise_pct": 8.9,
+                        "eps_estimate": 2.97,
+                        "surprise_pct": 8.3,
                         "is_report_date": true
                     },
                     {
@@ -15243,14 +15333,14 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 58.51,
+                "price": 54.76,
                 "currency": "USD",
-                "market_cap": 310980640768.0,
+                "market_cap": 291071688704.0,
                 "beat_rate": 88,
                 "avg_surprise": 885.8,
                 "next_date": "2027-01-28",
-                "days_until": 55,
-                "date_estimate": false,
+                "days_until": 52,
+                "date_estimate": true,
                 "eps_estimate": 0.249,
                 "rev_estimate": 15618519180.0,
                 "last": {
@@ -15259,7 +15349,7 @@
                     "eps_estimate": 0.4,
                     "surprise_pct": 30.3,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 126.1,
                     "revenue": 16513000000.0,
                     "revenue_yoy": 20.9,
@@ -15333,14 +15423,14 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 97.39,
+                "price": 98.95,
                 "currency": "USD",
-                "market_cap": 18805397504.0,
+                "market_cap": 19106623488.0,
                 "beat_rate": 100,
-                "avg_surprise": 130.9,
+                "avg_surprise": 156.8,
                 "next_date": "2027-02-04",
-                "days_until": 62,
-                "date_estimate": false,
+                "days_until": 59,
+                "date_estimate": true,
                 "eps_estimate": 2.455,
                 "rev_estimate": 1024910010.0,
                 "last": {
@@ -15349,8 +15439,8 @@
                     "eps_estimate": 1.33,
                     "surprise_pct": 5.6,
                     "is_report_date": true,
-                    "days_ago": 36,
-                    "eps_yoy": 11.1,
+                    "days_ago": 39,
+                    "eps_yoy": 75.0,
                     "revenue": 894957000.0,
                     "revenue_yoy": 53.0,
                     "reaction_pct": -29.2,
@@ -15374,30 +15464,30 @@
                     },
                     {
                         "date": "2025-07-31",
-                        "eps_actual": 0.92,
+                        "eps_actual": 0.45,
                         "eps_estimate": 0.19,
-                        "surprise_pct": 34.0,
+                        "surprise_pct": 138.4,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-10-30",
-                        "eps_actual": 1.26,
-                        "eps_estimate": 1.05,
-                        "surprise_pct": 20.7,
+                        "eps_actual": 0.8,
+                        "eps_estimate": 0.52,
+                        "surprise_pct": 53.8,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-02-05",
-                        "eps_actual": 1.68,
-                        "eps_estimate": 1.45,
-                        "surprise_pct": 16.4,
+                        "eps_actual": 1.24,
+                        "eps_estimate": 0.93,
+                        "surprise_pct": 33.1,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-04-30",
-                        "eps_actual": 1.4,
-                        "eps_estimate": 1.11,
-                        "surprise_pct": 26.1,
+                        "eps_actual": 1.01,
+                        "eps_estimate": 0.56,
+                        "surprise_pct": 79.1,
                         "is_report_date": true
                     },
                     {
@@ -15423,13 +15513,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 254.52,
+                "price": 255.22,
                 "currency": "USD",
-                "market_cap": 2752159940608.0,
+                "market_cap": 2759675084800.0,
                 "beat_rate": 88,
                 "avg_surprise": 49.5,
                 "next_date": "2027-02-04",
-                "days_until": 62,
+                "days_until": 59,
                 "date_estimate": true,
                 "eps_estimate": 2.491,
                 "rev_estimate": 244980536200.0,
@@ -15439,34 +15529,34 @@
                     "eps_estimate": 1.96,
                     "surprise_pct": -3.5,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": -3.1,
                     "revenue": 201944000000.0,
-                    "revenue_yoy": 12.1,
+                    "revenue_yoy": 20.4,
                     "reaction_pct": -1.4,
                     "verdict": "MISS",
-                    "summary": "Eps -3.5% onder verwachting, omzetgroei +12.1% j-o-j, markt afgestraft (-1.4% dag erna)"
+                    "summary": "Eps -3.5% onder verwachting, omzetgroei +20.4% j-o-j, markt afgestraft (-1.4% dag erna)"
                 },
                 "history": [
                     {
                         "date": "2025-02-06",
                         "eps_actual": 1.86,
                         "eps_estimate": 1.48,
-                        "surprise_pct": 25.3,
+                        "surprise_pct": 25.4,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-05-01",
                         "eps_actual": 1.59,
                         "eps_estimate": 1.36,
-                        "surprise_pct": 16.8,
+                        "surprise_pct": 17.1,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-07-31",
                         "eps_actual": 1.68,
-                        "eps_estimate": 1.32,
-                        "surprise_pct": 27.2,
+                        "eps_estimate": 1.33,
+                        "surprise_pct": 26.1,
                         "is_report_date": true
                     },
                     {
@@ -15513,23 +15603,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 668.06,
+                "price": 676.23,
                 "currency": "USD",
-                "market_cap": 581997953024.0,
+                "market_cap": 589115424768.0,
                 "beat_rate": 100,
                 "avg_surprise": 4.7,
                 "next_date": "2027-01-28",
-                "days_until": 55,
-                "date_estimate": false,
-                "eps_estimate": 5.113,
-                "rev_estimate": 9914548610.0,
+                "days_until": 52,
+                "date_estimate": true,
+                "eps_estimate": 5.112,
+                "rev_estimate": 9911893770.0,
                 "last": {
                     "date": "2026-10-29",
                     "eps_actual": 5.31,
                     "eps_estimate": 5.17,
                     "surprise_pct": 2.7,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 21.2,
                     "revenue": 9807000000.0,
                     "revenue_yoy": 14.0,
@@ -15603,23 +15693,23 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 1424.07,
+                "price": 1421.32,
                 "currency": "USD",
-                "market_cap": 1268483227648.0,
+                "market_cap": 1266029166592.0,
                 "beat_rate": 88,
                 "avg_surprise": 14.2,
                 "next_date": "2027-02-03",
-                "days_until": 61,
+                "days_until": 58,
                 "date_estimate": true,
-                "eps_estimate": 11.262,
-                "rev_estimate": 24725153700.0,
+                "eps_estimate": 11.257,
+                "rev_estimate": 24790420370.0,
                 "last": {
                     "date": "2026-10-29",
                     "eps_actual": 7.48,
                     "eps_estimate": 6.35,
                     "surprise_pct": 17.9,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 6.6,
                     "revenue": 24397000000.0,
                     "revenue_yoy": 38.6,
@@ -15693,13 +15783,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 144.56,
+                "price": 142.94,
                 "currency": "USD",
-                "market_cap": 356375920640.0,
+                "market_cap": 352382222336.0,
                 "beat_rate": 100,
                 "avg_surprise": 31.4,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": false,
                 "eps_estimate": 1.745,
                 "rev_estimate": 16283245050.0,
@@ -15709,7 +15799,7 @@
                     "eps_estimate": 2.08,
                     "surprise_pct": 19.6,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": -3.5,
                     "revenue": 18085000000.0,
                     "revenue_yoy": 4.7,
@@ -15783,13 +15873,13 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 586.44,
+                "price": 561.15,
                 "currency": "USD",
-                "market_cap": 268351537152.0,
+                "market_cap": 256778977280.0,
                 "beat_rate": 75,
                 "avg_surprise": 8.6,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": false,
                 "eps_estimate": 6.458,
                 "rev_estimate": 20769648150.0,
@@ -15799,7 +15889,7 @@
                     "eps_estimate": 7.03,
                     "surprise_pct": 2.4,
                     "is_report_date": true,
-                    "days_ago": 36,
+                    "days_ago": 39,
                     "eps_yoy": 45.5,
                     "revenue": 20682000000.0,
                     "revenue_yoy": 17.3,
@@ -15873,23 +15963,23 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 91.07,
+                "price": 91.58,
                 "currency": "USD",
-                "market_cap": 73042575360.0,
+                "market_cap": 73451618304.0,
                 "beat_rate": 50,
-                "avg_surprise": -1.3,
+                "avg_surprise": -1.0,
                 "next_date": "2027-02-10",
-                "days_until": 68,
-                "date_estimate": false,
-                "eps_estimate": 0.776,
-                "rev_estimate": 4700916280.0,
+                "days_until": 65,
+                "date_estimate": true,
+                "eps_estimate": 0.775,
+                "rev_estimate": 4699443940.0,
                 "last": {
                     "date": "2026-10-28",
                     "eps_actual": 0.97,
                     "eps_estimate": 0.93,
                     "surprise_pct": 4.7,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 14.1,
                     "revenue": 5121290000.0,
                     "revenue_yoy": 8.8,
@@ -15909,14 +15999,14 @@
                         "date": "2025-04-23",
                         "eps_actual": 0.62,
                         "eps_estimate": 0.66,
-                        "surprise_pct": -5.2,
+                        "surprise_pct": -5.6,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-07-23",
                         "eps_actual": 0.78,
                         "eps_estimate": 0.78,
-                        "surprise_pct": -28.0,
+                        "surprise_pct": -25.0,
                         "is_report_date": true
                     },
                     {
@@ -15930,7 +16020,7 @@
                         "date": "2026-02-04",
                         "eps_actual": 0.71,
                         "eps_estimate": 0.72,
-                        "surprise_pct": -2.1,
+                        "surprise_pct": -1.9,
                         "is_report_date": true
                     },
                     {
@@ -15964,14 +16054,14 @@
                     "bot",
                     "kandidaat"
                 ],
-                "price": 87.93,
+                "price": 86.32,
                 "currency": "USD",
-                "market_cap": 16950187008.0,
+                "market_cap": 16639828992.0,
                 "beat_rate": 75,
                 "avg_surprise": 9.4,
                 "next_date": "2027-02-09",
-                "days_until": 67,
-                "date_estimate": false,
+                "days_until": 64,
+                "date_estimate": true,
                 "eps_estimate": 0.85,
                 "rev_estimate": 1836092180.0,
                 "last": {
@@ -15980,7 +16070,7 @@
                     "eps_estimate": 1.03,
                     "surprise_pct": 16.1,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 22.7,
                     "revenue": 1966000000.0,
                     "revenue_yoy": 2.6,
@@ -16054,23 +16144,23 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 79.24,
+                "price": 78.14,
                 "currency": "USD",
-                "market_cap": 30167500800.0,
+                "market_cap": 29748719616.0,
                 "beat_rate": 62,
                 "avg_surprise": 0.8,
                 "next_date": "2027-01-27",
-                "days_until": 54,
+                "days_until": 51,
                 "date_estimate": true,
                 "eps_estimate": 1.075,
-                "rev_estimate": 3944430290.0,
+                "rev_estimate": 3941359080.0,
                 "last": {
                     "date": "2026-10-28",
                     "eps_actual": 1.05,
                     "eps_estimate": 1.01,
                     "surprise_pct": 3.5,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 0.0,
                     "revenue": 3914000000.0,
                     "revenue_yoy": 6.1,
@@ -16144,13 +16234,13 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 324.28,
+                "price": 312.79,
                 "currency": "USD",
-                "market_cap": 75946164224.0,
+                "market_cap": 73255223296.0,
                 "beat_rate": 75,
                 "avg_surprise": 2.5,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": false,
                 "eps_estimate": 6.459,
                 "rev_estimate": 25456682320.0,
@@ -16160,13 +16250,13 @@
                     "eps_estimate": 3.38,
                     "surprise_pct": 10.5,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": -38.4,
                     "revenue": 22855000000.0,
-                    "revenue_yoy": -2.6,
+                    "revenue_yoy": 2.7,
                     "reaction_pct": 1.1,
                     "verdict": "BEAT",
-                    "summary": "Eps +10.5% boven verwachting, omzetkrimp -2.6% j-o-j, markt beloond (+1.1% dag erna)"
+                    "summary": "Eps +10.5% boven verwachting, omzetgroei +2.7% j-o-j, markt beloond (+1.1% dag erna)"
                 },
                 "history": [
                     {
@@ -16234,15 +16324,15 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 84.46,
+                "price": 83.57,
                 "currency": "USD",
-                "market_cap": 87662469120.0,
+                "market_cap": 86743547904.0,
                 "beat_rate": 88,
                 "avg_surprise": 12.0,
                 "next_date": "2027-01-27",
-                "days_until": 54,
+                "days_until": 51,
                 "date_estimate": true,
-                "eps_estimate": 1.068,
+                "eps_estimate": 1.066,
                 "rev_estimate": 4370528970.0,
                 "last": {
                     "date": "2026-10-28",
@@ -16250,7 +16340,7 @@
                     "eps_estimate": 1.02,
                     "surprise_pct": -2.3,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 4.2,
                     "revenue": 4106000000.0,
                     "revenue_yoy": 20.5,
@@ -16324,14 +16414,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 450.0,
+                "price": 451.54,
                 "currency": "USD",
-                "market_cap": 3341787594752.0,
+                "market_cap": 3353223888896.0,
                 "beat_rate": 100,
                 "avg_surprise": 7.2,
                 "next_date": "2027-01-27",
-                "days_until": 54,
-                "date_estimate": false,
+                "days_until": 51,
+                "date_estimate": true,
                 "eps_estimate": 4.853,
                 "rev_estimate": 96677730320.0,
                 "last": {
@@ -16340,7 +16430,7 @@
                     "eps_estimate": 4.72,
                     "surprise_pct": 3.6,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": 18.4,
                     "revenue": 92279000000.0,
                     "revenue_yoy": 18.8,
@@ -16414,14 +16504,14 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 285.39,
+                "price": 288.85,
                 "currency": "USD",
-                "market_cap": 3508584841216.0,
+                "market_cap": 3551122948096.0,
                 "beat_rate": 88,
                 "avg_surprise": 59.2,
                 "next_date": "2027-02-03",
-                "days_until": 61,
-                "date_estimate": false,
+                "days_until": 58,
+                "date_estimate": true,
                 "eps_estimate": 3.253,
                 "rev_estimate": 142292541110.0,
                 "last": {
@@ -16430,7 +16520,7 @@
                     "eps_estimate": 3.01,
                     "surprise_pct": -29.5,
                     "is_report_date": true,
-                    "days_ago": 37,
+                    "days_ago": 40,
                     "eps_yoy": -26.1,
                     "revenue": 127577000000.0,
                     "revenue_yoy": 24.7,
@@ -16450,7 +16540,7 @@
                         "date": "2025-04-24",
                         "eps_actual": 2.81,
                         "eps_estimate": 2.01,
-                        "surprise_pct": 39.8,
+                        "surprise_pct": 40.1,
                         "is_report_date": true
                     },
                     {
@@ -16505,13 +16595,13 @@
                     "portfolio",
                     "mega-cap"
                 ],
-                "price": 430.97,
+                "price": 434.83,
                 "currency": "USD",
-                "market_cap": 804103847936.0,
+                "market_cap": 811305795584.0,
                 "beat_rate": 100,
                 "avg_surprise": 31.3,
                 "next_date": "2027-01-26",
-                "days_until": 53,
+                "days_until": 50,
                 "date_estimate": true,
                 "eps_estimate": 3.625,
                 "rev_estimate": 12196693020.0,
@@ -16521,7 +16611,7 @@
                     "eps_estimate": 3.44,
                     "surprise_pct": 114.0,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 16.8,
                     "revenue": 12139000000.0,
                     "revenue_yoy": 13.2,
@@ -16595,13 +16685,13 @@
                 "tags": [
                     "portfolio"
                 ],
-                "price": 21.88,
+                "price": 20.96,
                 "currency": "USD",
-                "market_cap": 2895036416.0,
+                "market_cap": 2773307136.0,
                 "beat_rate": 62,
                 "avg_surprise": -0.1,
                 "next_date": "2027-02-02",
-                "days_until": 60,
+                "days_until": 57,
                 "date_estimate": true,
                 "eps_estimate": 0.271,
                 "rev_estimate": 239552680.0,
@@ -16611,7 +16701,7 @@
                     "eps_estimate": 0.5,
                     "surprise_pct": -18.7,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": -54.4,
                     "revenue": 293329000.0,
                     "revenue_yoy": -28.5,
@@ -16685,13 +16775,13 @@
                 "tags": [
                     "portfolio"
                 ],
-                "price": 4.45,
+                "price": 4.49,
                 "currency": "EUR",
-                "market_cap": 16782168064.0,
+                "market_cap": 16917965824.0,
                 "beat_rate": 0,
                 "avg_surprise": -18.7,
                 "next_date": "2027-01-28",
-                "days_until": 55,
+                "days_until": 52,
                 "date_estimate": false,
                 "eps_estimate": 0.269,
                 "rev_estimate": 1513434480.0,
@@ -16701,7 +16791,7 @@
                     "eps_estimate": 0.06,
                     "surprise_pct": -60.0,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 20.0,
                     "revenue": 1463000000.0,
                     "revenue_yoy": null,
@@ -16775,13 +16865,13 @@
                 "tags": [
                     "bot"
                 ],
-                "price": 313.33,
+                "price": 310.16,
                 "currency": "USD",
-                "market_cap": 87878967296.0,
+                "market_cap": 86989889536.0,
                 "beat_rate": 75,
                 "avg_surprise": 24.1,
                 "next_date": "2027-02-09",
-                "days_until": 67,
+                "days_until": 64,
                 "date_estimate": true,
                 "eps_estimate": 2.192,
                 "rev_estimate": 4748326220.0,
@@ -16791,7 +16881,7 @@
                     "eps_estimate": 2.17,
                     "surprise_pct": 30.0,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 5.3,
                     "revenue": 4694800000.0,
                     "revenue_yoy": 12.7,
@@ -16865,14 +16955,14 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 288.23,
+                "price": 282.98,
                 "currency": "USD",
-                "market_cap": 81914970112.0,
+                "market_cap": 80422920192.0,
                 "beat_rate": 100,
-                "avg_surprise": 46.8,
+                "avg_surprise": 48.6,
                 "next_date": "2027-02-02",
-                "days_until": 60,
-                "date_estimate": false,
+                "days_until": 57,
+                "date_estimate": true,
                 "eps_estimate": 2.995,
                 "rev_estimate": 4286633770.0,
                 "last": {
@@ -16881,7 +16971,7 @@
                     "eps_estimate": 2.97,
                     "surprise_pct": 88.0,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 6.8,
                     "revenue": 4236000000.0,
                     "revenue_yoy": 4.4,
@@ -16893,43 +16983,43 @@
                     {
                         "date": "2025-02-05",
                         "eps_actual": 2.54,
-                        "eps_estimate": 2.5,
-                        "surprise_pct": 1.5,
+                        "eps_estimate": 2.49,
+                        "surprise_pct": 1.9,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-04-30",
                         "eps_actual": 2.38,
                         "eps_estimate": 2.35,
-                        "surprise_pct": 109.0,
+                        "surprise_pct": 114.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-07-30",
                         "eps_actual": 2.58,
-                        "eps_estimate": 2.56,
-                        "surprise_pct": 62.0,
+                        "eps_estimate": 2.57,
+                        "surprise_pct": 52.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2025-10-24",
                         "eps_actual": 2.81,
-                        "eps_estimate": 2.72,
-                        "surprise_pct": 3.5,
+                        "eps_estimate": 2.7,
+                        "surprise_pct": 4.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-02-03",
                         "eps_actual": 2.72,
                         "eps_estimate": 2.69,
-                        "surprise_pct": 105.0,
+                        "surprise_pct": 124.0,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-04-30",
                         "eps_actual": 2.66,
                         "eps_estimate": 2.56,
-                        "surprise_pct": 3.8,
+                        "surprise_pct": 3.7,
                         "is_report_date": true
                     },
                     {
@@ -16955,23 +17045,23 @@
                 "tags": [
                     "kandidaat"
                 ],
-                "price": 144.29,
+                "price": 136.52,
                 "currency": "USD",
-                "market_cap": 86602817536.0,
+                "market_cap": 81939267584.0,
                 "beat_rate": 100,
                 "avg_surprise": 5.6,
                 "next_date": "2027-02-03",
-                "days_until": 61,
+                "days_until": 58,
                 "date_estimate": true,
                 "eps_estimate": 1.212,
-                "rev_estimate": 6513639120.0,
+                "rev_estimate": 6513664120.0,
                 "last": {
                     "date": "2026-10-27",
                     "eps_actual": 1.66,
                     "eps_estimate": 1.59,
                     "surprise_pct": 4.6,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 31.7,
                     "revenue": 7113000000.0,
                     "revenue_yoy": 10.4,
@@ -17045,23 +17135,23 @@
                 "tags": [
                     "watchlist"
                 ],
-                "price": 69.06,
+                "price": 68.41,
                 "currency": "USD",
-                "market_cap": 62187925504.0,
-                "beat_rate": 88,
-                "avg_surprise": 27.2,
+                "market_cap": 61598105600.0,
+                "beat_rate": 75,
+                "avg_surprise": 24.8,
                 "next_date": "2027-02-10",
-                "days_until": 68,
+                "days_until": 65,
                 "date_estimate": true,
                 "eps_estimate": 0.647,
-                "rev_estimate": 1516141530.0,
+                "rev_estimate": 1516088890.0,
                 "last": {
                     "date": "2026-10-27",
                     "eps_actual": 0.51,
                     "eps_estimate": 0.55,
                     "surprise_pct": -8.1,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": -16.4,
                     "revenue": 1424000000.0,
                     "revenue_yoy": 11.8,
@@ -17079,9 +17169,9 @@
                     },
                     {
                         "date": "2025-04-30",
-                        "eps_actual": 0.44,
-                        "eps_estimate": 0.37,
-                        "surprise_pct": 19.8,
+                        "eps_actual": 0.37,
+                        "eps_estimate": 0.33,
+                        "surprise_pct": 13.5,
                         "is_report_date": true
                     },
                     {
@@ -17100,16 +17190,16 @@
                     },
                     {
                         "date": "2026-02-10",
-                        "eps_actual": 0.73,
-                        "eps_estimate": 0.68,
-                        "surprise_pct": 6.3,
+                        "eps_actual": 0.66,
+                        "eps_estimate": 0.64,
+                        "surprise_pct": 3.8,
                         "is_report_date": true
                     },
                     {
                         "date": "2026-04-28",
-                        "eps_actual": 0.47,
-                        "eps_estimate": 0.43,
-                        "surprise_pct": 8.6,
+                        "eps_actual": 0.38,
+                        "eps_estimate": 0.39,
+                        "surprise_pct": -2.0,
                         "is_report_date": true
                     },
                     {
@@ -17135,15 +17225,15 @@
                 "tags": [
                     "mega-cap"
                 ],
-                "price": 95.72,
+                "price": 96.34,
                 "currency": "USD",
-                "market_cap": 411778088960.0,
+                "market_cap": 414424170496.0,
                 "beat_rate": 100,
                 "avg_surprise": 4.2,
                 "next_date": "2027-02-09",
-                "days_until": 67,
-                "date_estimate": false,
-                "eps_estimate": 0.608,
+                "days_until": 64,
+                "date_estimate": true,
+                "eps_estimate": 0.607,
                 "rev_estimate": 11310181280.0,
                 "last": {
                     "date": "2026-10-27",
@@ -17151,7 +17241,7 @@
                     "eps_estimate": 0.88,
                     "surprise_pct": 3.3,
                     "is_report_date": true,
-                    "days_ago": 38,
+                    "days_ago": 41,
                     "eps_yoy": 11.0,
                     "revenue": 13380000000.0,
                     "revenue_yoy": 7.4,
@@ -17217,645 +17307,14 @@
                         "is_report_date": true
                     }
                 ]
-            },
-            {
-                "ticker": "ALLE",
-                "name": "Allegion plc",
-                "sector": "Industrials",
-                "tags": [
-                    "bot",
-                    "kandidaat"
-                ],
-                "price": 192.37,
-                "currency": "USD",
-                "market_cap": 16220913664.0,
-                "beat_rate": 75,
-                "avg_surprise": 3.4,
-                "next_date": "2027-02-16",
-                "days_until": 74,
-                "date_estimate": true,
-                "eps_estimate": 2.318,
-                "rev_estimate": 1124945820.0,
-                "last": {
-                    "date": "2026-10-22",
-                    "eps_actual": 2.6,
-                    "eps_estimate": 2.51,
-                    "surprise_pct": 3.7,
-                    "is_report_date": true,
-                    "days_ago": 43,
-                    "eps_yoy": 13.0,
-                    "revenue": 1172600000.0,
-                    "revenue_yoy": 9.6,
-                    "reaction_pct": 1.4,
-                    "verdict": "BEAT",
-                    "summary": "Eps +3.7% boven verwachting, omzetgroei +9.6% j-o-j, markt beloond (+1.4% dag erna)"
-                },
-                "history": [
-                    {
-                        "date": "2025-02-18",
-                        "eps_actual": 1.86,
-                        "eps_estimate": 1.75,
-                        "surprise_pct": 6.3,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-24",
-                        "eps_actual": 1.86,
-                        "eps_estimate": 1.67,
-                        "surprise_pct": 11.2,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-24",
-                        "eps_actual": 2.04,
-                        "eps_estimate": 1.99,
-                        "surprise_pct": 2.7,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-23",
-                        "eps_actual": 2.3,
-                        "eps_estimate": 2.24,
-                        "surprise_pct": 2.5,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-02-17",
-                        "eps_actual": 1.94,
-                        "eps_estimate": 1.98,
-                        "surprise_pct": -2.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-28",
-                        "eps_actual": 1.8,
-                        "eps_estimate": 1.9,
-                        "surprise_pct": -5.1,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-23",
-                        "eps_actual": 2.4,
-                        "eps_estimate": 2.22,
-                        "surprise_pct": 8.3,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-22",
-                        "eps_actual": 2.6,
-                        "eps_estimate": 2.51,
-                        "surprise_pct": 3.7,
-                        "is_report_date": true
-                    }
-                ]
-            },
-            {
-                "ticker": "PG",
-                "name": "Procter & Gamble Company (The)",
-                "sector": "Consumer Defensive",
-                "tags": [
-                    "mega-cap"
-                ],
-                "price": 175.88,
-                "currency": "USD",
-                "market_cap": 407651680256.0,
-                "beat_rate": 100,
-                "avg_surprise": 43.3,
-                "next_date": "2027-01-22",
-                "days_until": 49,
-                "date_estimate": false,
-                "eps_estimate": 1.812,
-                "rev_estimate": 22850406960.0,
-                "last": {
-                    "date": "2026-10-22",
-                    "eps_actual": 2.0,
-                    "eps_estimate": 1.89,
-                    "surprise_pct": 5.7,
-                    "is_report_date": true,
-                    "days_ago": 43,
-                    "eps_yoy": 0.5,
-                    "revenue": 23276000000.0,
-                    "revenue_yoy": 4.0,
-                    "reaction_pct": -2.1,
-                    "verdict": "BEAT",
-                    "summary": "Eps +5.7% boven verwachting, omzetgroei +4.0% j-o-j, markt afgestraft (-2.1% dag erna)"
-                },
-                "history": [
-                    {
-                        "date": "2025-01-22",
-                        "eps_actual": 1.88,
-                        "eps_estimate": 1.86,
-                        "surprise_pct": 110.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-24",
-                        "eps_actual": 1.54,
-                        "eps_estimate": 1.53,
-                        "surprise_pct": 93.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-29",
-                        "eps_actual": 1.48,
-                        "eps_estimate": 1.42,
-                        "surprise_pct": 4.1,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-24",
-                        "eps_actual": 1.99,
-                        "eps_estimate": 1.9,
-                        "surprise_pct": 4.9,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-01-22",
-                        "eps_actual": 1.88,
-                        "eps_estimate": 1.86,
-                        "surprise_pct": 125.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-24",
-                        "eps_actual": 1.59,
-                        "eps_estimate": 1.56,
-                        "surprise_pct": 2.2,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-29",
-                        "eps_actual": 1.43,
-                        "eps_estimate": 1.41,
-                        "surprise_pct": 1.6,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-22",
-                        "eps_actual": 2.0,
-                        "eps_estimate": 1.89,
-                        "surprise_pct": 5.7,
-                        "is_report_date": true
-                    }
-                ]
-            },
-            {
-                "ticker": "NEE",
-                "name": "NextEra Energy, Inc.",
-                "sector": "Utilities",
-                "tags": [
-                    "bot"
-                ],
-                "price": 87.44,
-                "currency": "USD",
-                "market_cap": 183388454912.0,
-                "beat_rate": 100,
-                "avg_surprise": 28.6,
-                "next_date": "2027-01-27",
-                "days_until": 54,
-                "date_estimate": true,
-                "eps_estimate": 0.577,
-                "rev_estimate": 7954996850.0,
-                "last": {
-                    "date": "2026-10-21",
-                    "eps_actual": 1.24,
-                    "eps_estimate": 1.19,
-                    "surprise_pct": 4.2,
-                    "is_report_date": true,
-                    "days_ago": 44,
-                    "eps_yoy": 9.7,
-                    "revenue": 8090000000.0,
-                    "revenue_yoy": 1.6,
-                    "reaction_pct": 4.6,
-                    "verdict": "BEAT",
-                    "summary": "Eps +4.2% boven verwachting, omzetgroei +1.6% j-o-j, markt beloond (+4.6% dag erna)"
-                },
-                "history": [
-                    {
-                        "date": "2025-01-24",
-                        "eps_actual": 0.53,
-                        "eps_estimate": 0.53,
-                        "surprise_pct": 79.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-22",
-                        "eps_actual": 0.99,
-                        "eps_estimate": 0.98,
-                        "surprise_pct": 119.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-23",
-                        "eps_actual": 1.05,
-                        "eps_estimate": 1.01,
-                        "surprise_pct": 4.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-28",
-                        "eps_actual": 1.13,
-                        "eps_estimate": 1.02,
-                        "surprise_pct": 10.6,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-01-27",
-                        "eps_actual": 0.54,
-                        "eps_estimate": 0.53,
-                        "surprise_pct": 2.4,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-23",
-                        "eps_actual": 1.09,
-                        "eps_estimate": 1.03,
-                        "surprise_pct": 5.7,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-24",
-                        "eps_actual": 1.15,
-                        "eps_estimate": 1.11,
-                        "surprise_pct": 3.7,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-21",
-                        "eps_actual": 1.24,
-                        "eps_estimate": 1.19,
-                        "surprise_pct": 4.2,
-                        "is_report_date": true
-                    }
-                ]
-            },
-            {
-                "ticker": "META",
-                "name": "Meta Platforms, Inc.",
-                "sector": "Communication Services",
-                "tags": [
-                    "mega-cap"
-                ],
-                "price": 625.7,
-                "currency": "USD",
-                "market_cap": 1599440158720.0,
-                "beat_rate": 75,
-                "avg_surprise": 5.6,
-                "next_date": "2027-01-27",
-                "days_until": 54,
-                "date_estimate": true,
-                "eps_estimate": 8.719,
-                "rev_estimate": 75180017350.0,
-                "last": {
-                    "date": "2026-10-21",
-                    "eps_actual": 3.83,
-                    "eps_estimate": 5.42,
-                    "surprise_pct": -29.3,
-                    "is_report_date": true,
-                    "days_ago": 44,
-                    "eps_yoy": -47.2,
-                    "revenue": 64601000000.0,
-                    "revenue_yoy": 26.1,
-                    "reaction_pct": -7.0,
-                    "verdict": "MISS",
-                    "summary": "Eps -29.3% onder verwachting, omzetgroei +26.1% j-o-j, markt afgestraft (-7.0% dag erna)"
-                },
-                "history": [
-                    {
-                        "date": "2025-01-29",
-                        "eps_actual": 8.02,
-                        "eps_estimate": 6.74,
-                        "surprise_pct": 19.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-30",
-                        "eps_actual": 6.43,
-                        "eps_estimate": 5.21,
-                        "surprise_pct": 23.5,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-30",
-                        "eps_actual": 7.14,
-                        "eps_estimate": 5.86,
-                        "surprise_pct": 21.8,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-29",
-                        "eps_actual": 7.25,
-                        "eps_estimate": 6.67,
-                        "surprise_pct": 8.7,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-01-28",
-                        "eps_actual": 8.88,
-                        "eps_estimate": 8.22,
-                        "surprise_pct": 8.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-29",
-                        "eps_actual": 7.31,
-                        "eps_estimate": 6.82,
-                        "surprise_pct": 7.2,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-29",
-                        "eps_actual": 6.18,
-                        "eps_estimate": 7.22,
-                        "surprise_pct": -14.4,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-21",
-                        "eps_actual": 3.83,
-                        "eps_estimate": 5.42,
-                        "surprise_pct": -29.3,
-                        "is_report_date": true
-                    }
-                ]
-            },
-            {
-                "ticker": "TSLA",
-                "name": "Tesla, Inc.",
-                "sector": "Consumer Cyclical",
-                "tags": [
-                    "mega-cap"
-                ],
-                "price": 410.65,
-                "currency": "USD",
-                "market_cap": 1623200104448.0,
-                "beat_rate": 38,
-                "avg_surprise": -20.8,
-                "next_date": "2027-01-27",
-                "days_until": 54,
-                "date_estimate": false,
-                "eps_estimate": 0.505,
-                "rev_estimate": 29097152960.0,
-                "last": {
-                    "date": "2026-10-21",
-                    "eps_actual": 0.48,
-                    "eps_estimate": 0.45,
-                    "surprise_pct": 6.4,
-                    "is_report_date": true,
-                    "days_ago": 44,
-                    "eps_yoy": -4.0,
-                    "revenue": 28046000000.0,
-                    "revenue_yoy": -0.2,
-                    "reaction_pct": -3.1,
-                    "verdict": "BEAT",
-                    "summary": "Eps +6.4% boven verwachting, omzetkrimp -0.2% j-o-j, markt afgestraft (-3.1% dag erna)"
-                },
-                "history": [
-                    {
-                        "date": "2025-01-29",
-                        "eps_actual": 0.73,
-                        "eps_estimate": 0.77,
-                        "surprise_pct": -5.1,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-22",
-                        "eps_actual": 0.27,
-                        "eps_estimate": 0.41,
-                        "surprise_pct": -34.9,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-23",
-                        "eps_actual": 0.4,
-                        "eps_estimate": 0.4,
-                        "surprise_pct": -111.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-22",
-                        "eps_actual": 0.5,
-                        "eps_estimate": 0.56,
-                        "surprise_pct": -10.5,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-01-28",
-                        "eps_actual": 0.5,
-                        "eps_estimate": 0.45,
-                        "surprise_pct": 11.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-22",
-                        "eps_actual": 0.41,
-                        "eps_estimate": 0.35,
-                        "surprise_pct": 17.1,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-22",
-                        "eps_actual": 0.33,
-                        "eps_estimate": 0.54,
-                        "surprise_pct": -39.1,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-21",
-                        "eps_actual": 0.48,
-                        "eps_estimate": 0.45,
-                        "surprise_pct": 6.4,
-                        "is_report_date": true
-                    }
-                ]
-            },
-            {
-                "ticker": "NFLX",
-                "name": "Netflix, Inc.",
-                "sector": "Communication Services",
-                "tags": [
-                    "mega-cap"
-                ],
-                "price": 57.98,
-                "currency": "USD",
-                "market_cap": 238084784128.0,
-                "beat_rate": 75,
-                "avg_surprise": 36.4,
-                "next_date": "2027-01-19",
-                "days_until": 46,
-                "date_estimate": false,
-                "eps_estimate": 0.676,
-                "rev_estimate": 13446130180.0,
-                "last": {
-                    "date": "2026-10-20",
-                    "eps_actual": 0.87,
-                    "eps_estimate": 0.82,
-                    "surprise_pct": 5.8,
-                    "is_report_date": true,
-                    "days_ago": 45,
-                    "eps_yoy": 47.5,
-                    "revenue": 12874176000.0,
-                    "revenue_yoy": 11.8,
-                    "reaction_pct": -5.3,
-                    "verdict": "BEAT",
-                    "summary": "Eps +5.8% boven verwachting, omzetgroei +11.8% j-o-j, markt afgestraft (-5.3% dag erna)"
-                },
-                "history": [
-                    {
-                        "date": "2025-01-21",
-                        "eps_actual": 0.43,
-                        "eps_estimate": 0.42,
-                        "surprise_pct": 1.8,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-17",
-                        "eps_actual": 0.66,
-                        "eps_estimate": 0.57,
-                        "surprise_pct": 16.4,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-17",
-                        "eps_actual": 0.72,
-                        "eps_estimate": 0.71,
-                        "surprise_pct": 1.9,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-21",
-                        "eps_actual": 0.59,
-                        "eps_estimate": 0.7,
-                        "surprise_pct": -15.8,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-01-20",
-                        "eps_actual": 0.56,
-                        "eps_estimate": 0.55,
-                        "surprise_pct": 143.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-16",
-                        "eps_actual": 1.23,
-                        "eps_estimate": 1.32,
-                        "surprise_pct": -6.9,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-16",
-                        "eps_actual": 0.8,
-                        "eps_estimate": 0.79,
-                        "surprise_pct": 145.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-20",
-                        "eps_actual": 0.87,
-                        "eps_estimate": 0.82,
-                        "surprise_pct": 5.8,
-                        "is_report_date": true
-                    }
-                ]
-            },
-            {
-                "ticker": "GE",
-                "name": "GE Aerospace",
-                "sector": "Industrials",
-                "tags": [
-                    "mega-cap"
-                ],
-                "price": 336.82,
-                "currency": "USD",
-                "market_cap": 348053602304.0,
-                "beat_rate": 100,
-                "avg_surprise": 14.9,
-                "next_date": "2027-01-21",
-                "days_until": 48,
-                "date_estimate": false,
-                "eps_estimate": 2.029,
-                "rev_estimate": 13298054320.0,
-                "last": {
-                    "date": "2026-10-20",
-                    "eps_actual": 2.25,
-                    "eps_estimate": 2.02,
-                    "surprise_pct": 11.4,
-                    "is_report_date": true,
-                    "days_ago": 45,
-                    "eps_yoy": 35.5,
-                    "revenue": 14118000000.0,
-                    "revenue_yoy": 15.9,
-                    "reaction_pct": -1.3,
-                    "verdict": "BEAT",
-                    "summary": "Eps +11.4% boven verwachting, omzetgroei +15.9% j-o-j, markt afgestraft (-1.3% dag erna)"
-                },
-                "history": [
-                    {
-                        "date": "2025-01-23",
-                        "eps_actual": 1.32,
-                        "eps_estimate": 1.04,
-                        "surprise_pct": 26.9,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-04-22",
-                        "eps_actual": 1.49,
-                        "eps_estimate": 1.27,
-                        "surprise_pct": 17.5,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-07-17",
-                        "eps_actual": 1.66,
-                        "eps_estimate": 1.43,
-                        "surprise_pct": 16.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2025-10-21",
-                        "eps_actual": 1.66,
-                        "eps_estimate": 1.47,
-                        "surprise_pct": 13.0,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-01-22",
-                        "eps_actual": 1.57,
-                        "eps_estimate": 1.43,
-                        "surprise_pct": 9.8,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-04-21",
-                        "eps_actual": 1.86,
-                        "eps_estimate": 1.6,
-                        "surprise_pct": 16.3,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-07-16",
-                        "eps_actual": 2.02,
-                        "eps_estimate": 1.86,
-                        "surprise_pct": 8.6,
-                        "is_report_date": true
-                    },
-                    {
-                        "date": "2026-10-20",
-                        "eps_actual": 2.25,
-                        "eps_estimate": 2.02,
-                        "surprise_pct": 11.4,
-                        "is_report_date": true
-                    }
-                ]
             }
         ],
         "ai_summary": {
-            "text": "## Wat opviel\n\n- **APP** is de absolute uitblinker: +55% omzetgroei, forse EPS-beat \u00e9n een koersstijging van 31%. De markt beloont hier groei \u00e9n winstgevendheid tegelijk \u2014 zeldzaam signaal.\n- **CRM en EXPE** laten een verontrustend patroon zien: beide sloegen de verwachtingen ruimschoots, maar daalden hard (-4.9% en -13.7%). De markt straft kennelijk de guidance of waardering, niet de cijfers zelf. Bij EXPE is -13.7% bij een 100% beat-rate ronduit alarmerend.\n- **EMR** rapporteerde een surprise van 48% \u2014 maar dat getal is misleidend door een verwachtingsanomaliteit. Toch daalde het aandeel 4.6%, wat wijst op teleurstelling in de outlook.\n\n## Om op te letten\n\n- **AVGO (9 dec)**: 100% beat-rate en cruciaal AI-halfgeleiderverhaal \u2014 na de NVDA-dip extra relevant. Guidance voor 2027 wordt het scharnierpunt.\n- **ADBE (9 dec)**: Groeivertraging door AI-concurrentie is de kernvraag. Elke guidance-verlaging wordt direct afgestraft.\n- **COST (10 dec)**: Consumenten-bellwether met 75% beat-rate. Ledengroei en traffic-data vertellen meer dan de EPS zelf.",
+            "text": "## Wat opviel\n\n- **APP** is de absolute uitblinker: 55% omzetgroei, forse EPS-beat \u00e9n +31% koersreactie \u2014 de markt gelooft het verhaal volledig. NVDA deed het cijfertechnisch niet minder goed (105% omzetgroei), maar werd desondanks afgestraft (-2.9%): verwachtingen lagen t\u00e9 hoog.\n- **EXPE en MELI** kregen harde klappen (-13.7% en -12%) ondanks respectievelijk een beat en slechts een kleine miss. De markt prijst groeivertraging af, niet het kwartaal zelf.\n- **CRM** behaalde een spectaculaire EPS-surprise van 20%, maar daalde toch -4.9% \u2014 klassiek \"sell the news\" bij een aandeel dat al veel verwachtte.\n\n## Om op te letten\n\n- **AVGO (12/9)** is de grootste katalysator van de week: beat-rate 100%, en als AI-infrastructuurspeler zit het in het kielzog van NVDA. Koersreactie kan beide kanten op schieten.\n- **ADBE (12/9)** heeft beat-rate 100% maar staat onder druk door AI-concurrentie \u2014 omzetgroei is hier de sleutel, niet alleen EPS.\n- **COST (12/10)** is een stabiele compounder; een miss zou een koopkans kunnen zijn gegeven de beat-rate van 88%.",
             "model": "claude-sonnet-4-6",
-            "generated_at": "2026-12-04T23:43:27.304747+00:00"
+            "generated_at": "2026-12-07T17:28:33.554620+00:00"
         }
     },
-    "earnings_at": "2026-12-04T23:43:14.998093+00:00",
+    "earnings_at": "2026-12-07T17:28:21.752279+00:00",
     "ticker_updated_at": "2026-12-07T12:05:07.798895+00:00"
 }
