@@ -617,7 +617,7 @@
     {
       "date": "2026-12-12",
       "degiro": 16895.5,
-      "tr": 13783.29,
+      "tr": 13831.52,
       "nexus": 7127.73,
       "bux": 2227.09
     },
@@ -2048,23 +2048,23 @@
     "Koers AI-bedrijf Anthropic meteen door het dak: aandeel opent 34 procent hoger",
     "Hoe Warren Buffett de beurs klopte in zeven stappen",
     "De Nederlandse beurs doet het dit jaar tot nu toe het beste in Europa. Blijft dat zo?",
-    "Dit is waarom de beurs opeens daalt en AMD intraday ruim 13% onder zijn dagtop zakt",
     "Waarom hebben beleggers geen last van de oorlogen en stijgt de beurs gewoon?",
+    "Dit is waarom de beurs opeens daalt en AMD intraday ruim 13% onder zijn dagtop zakt",
     "Is instappen op beurs interessanter geworden na de correctie? \u201cGoedkoop betekent niet altijd koopje\u201d"
   ],
   "tr_summary": {
-    "total": 13783.29,
-    "total_pl_pct": -12.4,
+    "total": 13831.52,
+    "total_pl_pct": -12.1,
     "total_invested": 15734.82,
     "interest_total": 0.0,
     "positions": [
       {
         "name": "Bitcoin",
-        "value": 5847.04,
-        "price": 44052.7812,
-        "pl_pct": -27.11,
-        "pl_eur": -2175.19,
-        "weight": 42.4
+        "value": 5895.27,
+        "price": 44416.1719,
+        "pl_pct": -26.51,
+        "pl_eur": -2126.96,
+        "weight": 42.6
       },
       {
         "name": "TDIV (Dev Div Leaders)",
@@ -2072,7 +2072,7 @@
         "price": 55.54,
         "pl_pct": 3.69,
         "pl_eur": 101.9,
-        "weight": 20.8
+        "weight": 20.7
       },
       {
         "name": "VWCE (All-World Acc)",
@@ -2080,7 +2080,7 @@
         "price": 165.0,
         "pl_pct": 2.33,
         "pl_eur": 57.94,
-        "weight": 18.5
+        "weight": 18.4
       },
       {
         "name": "CSP1 (S&P 500 EUR)",
@@ -2088,7 +2088,7 @@
         "price": 132.0197,
         "pl_pct": 3.25,
         "pl_eur": 73.68,
-        "weight": 17.0
+        "weight": 16.9
       },
       {
         "name": "VHYL (High Div Yield)",
@@ -2100,7 +2100,7 @@
       }
     ]
   },
-  "dashboard_updated": "2026-12-12T08:01:15.627926+00:00",
+  "dashboard_updated": "2026-12-12T23:04:35.926740+00:00",
   "degiro_summary": {
     "total": 16895.5,
     "total_pl_pct": 37.44,
@@ -2154,20 +2154,20 @@
   },
   "news_summary": [
     {
-      "theme": "AI-sector volatiliteit: Anthropic",
-      "summary": "Het AI-bedrijf Anthropic ging vandaag naar de beurs met een spectaculaire opening (+34%), maar zakte daarna hard in en sloot onder de introductieprijs. Dit illustreert de extreme volatiliteit in AI-aandelen en waarschuwt beleggers voor overbought condities na initi\u00eble hype."
+      "theme": "AI-bedrijven volatiel na beursgang",
+      "summary": "Anthropic debuteerde met sterke winsten (+34%), maar zakte direct onder introductieprijs. Dit toont extreme volatiliteit in AI-sector en waarschudt beleggers voor hype-driven valuaties die niet houdbaar zijn."
     },
     {
-      "theme": "Chipmakers onder druk",
-      "summary": "Nvidia daalde fors na berichten over een spionnen-affaire van de CEO, terwijl analisten debatteren welk chipaandeel (ASML, ASMI, BESI) stand houdt. Dit raakt beleggers met chipexposure in hun brede ETFs en onderstreept risico's in deze sleutelsektor."
+      "theme": "Tech-sector onder druk in VS",
+      "summary": "Nvidia en SpaceX dalen hard (Nvidia door spionage-incident bij CEO, SpaceX onder introductieprijs). Dit reflecteert bredere techmoeheid op S&P500 en beperkt groeiverwachtingen in growthaandelen."
     },
     {
-      "theme": "Nederlandse beurs outperformance",
-      "summary": "De Nederlandse beurs presteert dit jaar beter dan de rest van Europa, maar beleggers twijfelen of dit aanhoudt en of de huidige waarderingen nog aantrekkelijk zijn na recente correcties. Dit is relevant voor AEX-portefeuilles en het balanceren van regional allocation."
+      "theme": "Nederlandse beurs outperformt Europa",
+      "summary": "AEX doet het dit jaar het beste in Europa, terwijl Shell en lokale aandelen stevast presteren. Dit maakt Nederlandse posities relatief aantrekkelijk ondanks globale turbulentie en geopolitieke risico's."
     },
     {
-      "theme": "Private equity naar publieke markten",
-      "summary": "Interesse in beursintroducties van private bedrijven (SpaceX, mogelijk anderen) groeit onder huishoudens, terwijl analisten discussi\u00ebren over de rationele van dergelijke investeringen en renterisico's voor smallcaps. Dit markeert een shift in beleggerssentiment richting groei- en risicoposities."
+      "theme": "Beurscorrecties cre\u00ebren koopmogelijkheden",
+      "summary": "Na intraday-dalingen twijfelen beleggers of 'goedkoop' gelijk staat aan 'koopje'. Desondanks zien huishoudens en institutionele beleggers potentie in gecorrigeerde waarderingen op World-indices."
     }
   ],
   "bux_summary": {
@@ -3506,7 +3506,7 @@
     },
     {
       "date": "2026-12",
-      "value": 32905.88
+      "value": 32954.11
     }
   ],
   "first_buy_dates_by_isin": {
@@ -3567,7 +3567,7 @@
   "benchmark_history": {
     "sp500_ytd": 3.03,
     "aex_ytd": 13.89,
-    "msci_ytd": null
+    "msci_ytd": 13.78
   },
   "sector_rotation": {
     "Tech & AI": -10.2,
