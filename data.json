@@ -4209,8 +4209,8 @@
             "ticker": "NDSN",
             "name": "Nordson Corporation",
             "buy_price": 294.98,
-            "current_price": 318.42,
-            "current_value": 364.62,
+            "current_price": 318.6,
+            "current_value": 364.83,
             "buy_date": "2026-07-30",
             "industry_group": "Industrials",
             "sector": "Industrials",
@@ -4224,14 +4224,14 @@
             "atr_stop_price": 285.8,
             "confidence_at_entry": null,
             "shares": 1.1451,
-            "pl_percent": 7.95
+            "pl_percent": 8.01
         },
         {
             "ticker": "AVY",
             "name": "Avery Dennison Corporation",
             "buy_price": 171.26,
-            "current_price": 172.33,
-            "current_value": 343.42,
+            "current_price": 172.52,
+            "current_value": 343.8,
             "buy_date": "2026-09-15",
             "industry_group": "Consumer Cyclical",
             "sector": "Consumer Cyclical",
@@ -4245,14 +4245,14 @@
             "atr_stop_price": 165.08,
             "confidence_at_entry": null,
             "shares": 1.9928,
-            "pl_percent": 0.62
+            "pl_percent": 0.74
         },
         {
             "ticker": "MAR",
             "name": "Marriott International",
             "buy_price": 342.66,
-            "current_price": 397.92,
-            "current_value": 393.94,
+            "current_price": 398.22,
+            "current_value": 394.24,
             "buy_date": "2026-09-21",
             "industry_group": "Consumer Cyclical",
             "sector": "Consumer Cyclical",
@@ -4266,15 +4266,15 @@
             "atr_stop_price": 331.665,
             "confidence_at_entry": null,
             "shares": 0.99,
-            "pl_percent": 16.13,
+            "pl_percent": 16.21,
             "trailing_stop_price": 395.7243
         },
         {
             "ticker": "ECL",
             "name": "Ecolab Inc.",
             "buy_price": 280.82,
-            "current_price": 299.22,
-            "current_value": 388.03,
+            "current_price": 298.8,
+            "current_value": 387.48,
             "buy_date": "2026-10-06",
             "industry_group": "Materials",
             "sector": "Basic Materials",
@@ -4288,7 +4288,7 @@
             "atr_stop_price": 272.795,
             "confidence_at_entry": null,
             "shares": 1.2968,
-            "pl_percent": 6.55
+            "pl_percent": 6.4
         },
         {
             "ticker": "KVUE",
@@ -4315,8 +4315,8 @@
             "ticker": "GM",
             "name": "General Motors Company",
             "buy_price": 83.2,
-            "current_price": 83.22,
-            "current_value": 374.68,
+            "current_price": 83.37,
+            "current_value": 375.36,
             "buy_date": "2026-12-15",
             "industry_group": "Consumer Cyclical",
             "sector": "Consumer Cyclical",
@@ -4330,7 +4330,7 @@
             "atr_stop_price": 79.135,
             "confidence_at_entry": null,
             "shares": 4.5023,
-            "pl_percent": 0.02
+            "pl_percent": 0.2
         }
     ],
     "equity_history": [
@@ -4703,9 +4703,9 @@
     "portfolio": {
         "cash": 8112.83,
         "starting_capital": 10000.0,
-        "open_value": 2244.48,
-        "total_value": 10357.31,
-        "return_pct": 3.57
+        "open_value": 2245.5,
+        "total_value": 10358.33,
+        "return_pct": 3.58
     },
     "watchlist": [
         {
@@ -14776,5 +14776,6 @@
             "generated_at": "2026-12-17T20:59:08.213845+00:00"
         }
     },
-    "earnings_at": "2026-12-17T20:58:55.442871+00:00"
+    "earnings_at": "2026-12-17T20:58:55.442871+00:00",
+    "ticker_updated_at": "2026-12-17T22:46:03.660567+00:00"
 }
