@@ -585,7 +585,7 @@
     "initialized_at": "2026-04-04T00:00:00+00:00",
     "version": "nexus-v2",
     "post_mortem": {
-        "analysis": "# POST-MORTEM RAPPORT | Autonome Beleggingsbot\n\n## 1. PATROON\n**Kritisch:** 22,9% win rate is onhoudbaar. Dominante verliesmechanisme = **ATR-stop triggering op marginale prijsbewegingen** (<1-2%). MAS (-1,3%), ALLE (-0,6%), BF-B (-0,9%) suggereren stop-loss-plaatsing te dicht bij entry. Paradoxaal: recente wins tonen 8-10% potentieel, maar verliezen zijn systematisch klein \u2192 entry-signaal werkt, maar risk management faalt.\n\n## 2. ROOT CAUSE\n**Timing-falen, niet scoring.** ATR-berekening afgestemd op volatiliteit, maar niet op intraday noise. Stop-losses zitten binnen normale dagflucttuatie. Scoring genereert valide entry-signalen (MO: +8,3% win + later -1,1% loss = informatief), maar exit-discipline is slecht gekalibreerd.\n\n## 3. AANBEVELINGEN\n1. **ATR-multiplier verhogen:** Van huidige setting naar 2.5x ATR (i.p.v. 1.5x). Dit vermijdt whipsaws op <1% schommelingen.\n2. **Minimum hold-periode:** Dwing 5-10 handelsdag minimum voordat ATR-stop actief wordt. Reduceert timing-noise.\n\n## 4. SECTOR BIAS\n**Mijden:** Consumer Defensive (net -6 trades), Tech (9 verliezen).  \n**Zwaarder wegen:** Financials (break-even, maar volatieler \u2192 meer winners potentieel).\n\n**Verdict:** Fix risk management voordat volume toeneemt.",
+        "analysis": "# POST-MORTEM RAPPORT \u2013 AUTONOME BELEGGINGSBOT\n\n## 1. PATROON\n**Kritiek**: 22.9% win rate is onacceptabel. Consumer Defensive vertoont paradoxaal gedrag: 10 verliezen vs. 4 wins. Recente trend (dec 2026) toont **clustering van stop-losses binnen 3 dagen**, wat op volatiliteit-mismatch duidt. MO en BF-B zijn herhaalde offenders.\n\n## 2. ROOT CAUSE\n**Timing-faling**, niet selectie. ATR-stops worden te strak gezet (margins <1-2%):\n- MAS: $82.60 vs. $83.57 = 1.2% buffer\n- ALLE: $178.79 vs. $179.87 = 0.6% buffer\n\nBot wordt out-stopped door normale intraday-volatiliteit. Win-exits (MO +8.3%, EBAY +10.2%) werken; verlies-exits niet.\n\n## 3. AANBEVELINGEN\n1. **ATR-multiplicator verhogen**: Van huidige ~1.0x naar 1.5-2.0x ATR voor stops. Dit vermindert whipsaws.\n2. **Sector-quarantaine**: Consumer Defensive uit portfolio schrappen totdat analyse compleet (10:4 ratio is rood). Tech & AI reduceren naar max 10% allocation.\n\n## 4. SECTOR BIAS\n- **Mijden**: Consumer Defensive (negatieve ROI), Tech (9 verliezen)\n- **Behouden**: Financials (netto positief), Consumer Cyclical\n\n**Actie**: Back-test nieuwe ATR-parameters op 2026 Q4-data voordat redeployment.",
         "win_rate": 22.9,
         "worst_sectors": [
             [
@@ -639,7 +639,7 @@
             "Energy": -1.5,
             "Consumer Cyclical": 0.8999999999999999
         },
-        "run_at": "2026-12-21T23:31:21.194719+00:00"
+        "run_at": "2026-12-22T13:24:05.991127+00:00"
     },
     "portfolio_history": [
         {
@@ -2418,85 +2418,6 @@
     "first_investment_date": "2022-03-29",
     "predictions": [
         {
-            "date": "2026-12-03",
-            "macro_snapshot": {
-                "vix": 18.38,
-                "treasury_10y": 5.08
-            },
-            "candidates": [
-                {
-                    "ticker": "CTAS",
-                    "price": 223.65,
-                    "score": 5.12,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "MAS",
-                    "price": 86.37,
-                    "score": 5.0,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "ALLE",
-                    "price": 191.78,
-                    "score": 4.91,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "NDSN",
-                    "price": 333.67,
-                    "score": 4.71,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "DG",
-                    "price": 133.32,
-                    "score": 4.71,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "BF-B",
-                    "price": 29.11,
-                    "score": 4.56,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "MO",
-                    "price": 77.34,
-                    "score": 4.54,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "HLT",
-                    "price": 373.59,
-                    "score": 4.54,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "AVY",
-                    "price": 185.15,
-                    "score": 4.5,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "NEE",
-                    "price": 87.47,
-                    "score": 4.46,
-                    "recommended_action": "watch",
-                    "conviction": null
-                }
-            ]
-        },
-        {
             "date": "2026-12-04",
             "macro_snapshot": {
                 "vix": 21.67,
@@ -3364,6 +3285,85 @@
                     "conviction": null
                 }
             ]
+        },
+        {
+            "date": "2026-12-22",
+            "macro_snapshot": {
+                "vix": 18.07,
+                "treasury_10y": 5.01
+            },
+            "candidates": [
+                {
+                    "ticker": "DPZ",
+                    "price": 365.79,
+                    "score": 4.39,
+                    "recommended_action": "avoid",
+                    "conviction": null
+                },
+                {
+                    "ticker": "AMZN",
+                    "price": 269.62,
+                    "score": 4.38,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "HCA",
+                    "price": 492.43,
+                    "score": 4.29,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "GM",
+                    "price": 91.43,
+                    "score": 4.21,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "ALLE",
+                    "price": 180.44,
+                    "score": 4.21,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "REGN",
+                    "price": 1029.86,
+                    "score": 4.15,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "ILMN",
+                    "price": 237.82,
+                    "score": 4.03,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "VRTX",
+                    "price": 524.14,
+                    "score": 4.0,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "CCL",
+                    "price": 31.09,
+                    "score": 4.0,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "MO",
+                    "price": 75.8,
+                    "score": 3.94,
+                    "recommended_action": "watch",
+                    "conviction": null
+                }
+            ]
         }
     ],
     "portfolio_value_history": [
@@ -3664,19 +3664,19 @@
         "msci_ytd": 17.29
     },
     "sector_rotation": {
-        "Tech & AI": 3.8,
-        "Financials": -1.3,
-        "Healthcare": -0.8,
-        "Energy": 1.1,
-        "Industrials": 2.6,
-        "Consumer Cyclical": 0.5,
-        "Consumer Defensive": -3.5,
-        "Utilities": -1.1,
-        "Real Estate": 2.4,
-        "Materials": -2.1
+        "Tech & AI": 4.0,
+        "Financials": -0.9,
+        "Healthcare": -0.4,
+        "Energy": 1.8,
+        "Industrials": 3.0,
+        "Consumer Cyclical": 0.8,
+        "Consumer Defensive": -2.5,
+        "Utilities": -0.3,
+        "Real Estate": 3.4,
+        "Materials": -1.3
     },
     "sector_rotation_adj": {},
-    "sector_rotation_date": "2026-12-21T23:31:14.039963+00:00",
+    "sector_rotation_date": "2026-12-22T13:23:59.204732+00:00",
     "watch_list": [
         "MELI"
     ],
