@@ -585,7 +585,7 @@
     "initialized_at": "2026-04-04T00:00:00+00:00",
     "version": "nexus-v2",
     "post_mortem": {
-        "analysis": "# POST-MORTEM RAPPORT: AUTONOME BELEGGINGSBOT\n\n## 1. PATROON\n**Kritische observatie:** Win rate van 22,9% is onhoudbaar. Dominant patroon: **ATR-stops worden consistent TE DICHT gezet** (zie MAS $82,60 vs $83,57; ALLE $178,79 vs $179,87). Dit triggert whipsaw-verliezen op normale volatiliteit. Tegenstelling: wins gebruiken trailing-stops met >8% ruimte (MO +8,3%, EBAY +10,2%), wat werkbare strategie suggereert.\n\n## 2. ROOT CAUSE\n**Timing-systeem is ondermaats.** ATR-stop-multiplicator is ondergeschat voor huidige marktvolatiliteit. Entry-signalen slaan te vaak fout aan (19 wins vs 64 verliezen = 3,4:1 verliies-winfactor). Consumer Defensive en Tech hebben asymmetrisch slecht gepresteerd (10x en 9x verliezen vs 6x en 0x wins).\n\n## 3. AANBEVELINGEN\n1. **ATR-multiplicator verhogen:** Van ~1,0x naar 1,5-2,0x. Whipsaw-verliezen direct -60% reduceren.\n2. **Entry-scorelogica herzien:** Lage win rate wijst op slecht signaal-design. Implementeer minimum confidence-threshold (bijv. 3+ onafhankelijke indicatoren) voor entries. Hypothetisch impact: win rate naar 35-40%.\n\n## 4. SECTOR BIAS\n**Mijden:** Consumer Defensive (-10 net verliezen) en Tech & AI (-9). **Zwaarder:** Financials (+6 wins, maar -9 verliezen). Bias beter monitoren; mogelijk beter naar Utilities/Real Estate.\n\n**Aanbeveling:** Bot pauseren tot optimalisatie.",
+        "analysis": "# POST-MORTEM RAPPORT \u2013 AUTONOME BOT\n\n## 1. PATROON\n**Structureel systeem-falen.** Win rate 22,9% is catastrofaal (verwacht >40%). Verlies-/winstverhouding asymmetrisch: recente wins gemiddeld +9,2%, maar verliezen triggeren willekeurig dicht bij entry (MAS: $82,60 vs $83,57; ALLE: $178,79 vs $179,87). **ATR-stop is te strak.**\n\n## 2. ROOT CAUSE\n- **Timing-falen:** 64 verliezen vs 19 wins = entry-signaal fundamenteel slecht gecalibreerd\n- **Volatiliteit-mismatch:** ATR-stops snijden te snel af voordat trailing-stops kunnen renderen\n- **Herhalers:** MO, DXCM, GILD blijven terugkomen = geen positie-meidinglogica\n\n## 3. AANBEVELINGEN\n1. **ATR-multiplicator verhogen** van huidige ~1.0x naar 1.5-2.0x om shake-outs te vermijden\n2. **Sector-lock implementeren:** Consumer Defensive (10 verliezen vs 4 wins, ratio 2.5:1) en Tech & AI (9 verliezen) minimaal 30 dagen meiden na verlies\n\n## 4. SECTOR BIAS\n- **VERMIJDEN:** Consumer Defensive (netto -6), Tech (netto -9)\n- **ZWAARDER WEGEN:** Financials (break-even), maar alleen Large-Cap; Consumer Cyclical selectief\n\n**Actie:** Reset parameters + backtest Q1 2027 voor validatie.",
         "win_rate": 22.9,
         "worst_sectors": [
             [
@@ -639,7 +639,7 @@
             "Energy": -1.5,
             "Consumer Cyclical": 0.8999999999999999
         },
-        "run_at": "2026-12-22T21:55:34.885556+00:00"
+        "run_at": "2026-12-23T13:06:17.412283+00:00"
     },
     "portfolio_history": [
         {
@@ -2425,85 +2425,6 @@
     "first_investment_date": "2022-03-29",
     "predictions": [
         {
-            "date": "2026-12-04",
-            "macro_snapshot": {
-                "vix": 21.67,
-                "treasury_10y": 5.02
-            },
-            "candidates": [
-                {
-                    "ticker": "MO",
-                    "price": 79.28,
-                    "score": 5.12,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "ALLE",
-                    "price": 192.37,
-                    "score": 5.12,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "ITW",
-                    "price": 288.23,
-                    "score": 4.73,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "JCI",
-                    "price": 144.29,
-                    "score": 4.62,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "EXPE",
-                    "price": 258.23,
-                    "score": 4.57,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "HST",
-                    "price": 25.8,
-                    "score": 4.55,
-                    "recommended_action": "avoid",
-                    "conviction": null
-                },
-                {
-                    "ticker": "NDSN",
-                    "price": 336.23,
-                    "score": 4.53,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "AVY",
-                    "price": 186.44,
-                    "score": 4.51,
-                    "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "MAS",
-                    "price": 87.93,
-                    "score": 4.5,
-                    "recommended_action": "avoid",
-                    "conviction": null
-                },
-                {
-                    "ticker": "BBY",
-                    "price": 105.61,
-                    "score": 4.45,
-                    "recommended_action": "watch",
-                    "conviction": null
-                }
-            ]
-        },
-        {
             "date": "2026-12-07",
             "macro_snapshot": {
                 "vix": 24.48,
@@ -3371,6 +3292,85 @@
                     "conviction": null
                 }
             ]
+        },
+        {
+            "date": "2026-12-23",
+            "macro_snapshot": {
+                "vix": 17.17,
+                "treasury_10y": 5.01
+            },
+            "candidates": [
+                {
+                    "ticker": "GM",
+                    "price": 89.3,
+                    "score": 3.41,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "VRTX",
+                    "price": 517.44,
+                    "score": 3.05,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "EBAY",
+                    "price": 101.13,
+                    "score": 2.91,
+                    "recommended_action": "avoid",
+                    "conviction": null
+                },
+                {
+                    "ticker": "EXPE",
+                    "price": 239.17,
+                    "score": 2.9,
+                    "recommended_action": "avoid",
+                    "conviction": null
+                },
+                {
+                    "ticker": "ILMN",
+                    "price": 232.47,
+                    "score": 2.9,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "AMZN",
+                    "price": 272.83,
+                    "score": 2.87,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "DASH",
+                    "price": 174.89,
+                    "score": 2.69,
+                    "recommended_action": "avoid",
+                    "conviction": null
+                },
+                {
+                    "ticker": "ALLE",
+                    "price": 180.62,
+                    "score": 2.67,
+                    "recommended_action": "watch",
+                    "conviction": null
+                },
+                {
+                    "ticker": "CMG",
+                    "price": 36.81,
+                    "score": 2.65,
+                    "recommended_action": "avoid",
+                    "conviction": null
+                },
+                {
+                    "ticker": "REGN",
+                    "price": 1032.19,
+                    "score": 2.65,
+                    "recommended_action": "watch",
+                    "conviction": null
+                }
+            ]
         }
     ],
     "portfolio_value_history": [
@@ -3671,19 +3671,19 @@
         "msci_ytd": 17.03
     },
     "sector_rotation": {
-        "Tech & AI": 1.6,
-        "Financials": -0.3,
-        "Healthcare": -0.1,
-        "Energy": 3.3,
-        "Industrials": 2.8,
-        "Consumer Cyclical": 1.2,
-        "Consumer Defensive": -1.7,
-        "Utilities": 0.3,
-        "Real Estate": 4.1,
-        "Materials": -1.2
+        "Tech & AI": NaN,
+        "Financials": NaN,
+        "Healthcare": NaN,
+        "Energy": NaN,
+        "Industrials": NaN,
+        "Consumer Cyclical": NaN,
+        "Consumer Defensive": NaN,
+        "Utilities": NaN,
+        "Real Estate": NaN,
+        "Materials": NaN
     },
     "sector_rotation_adj": {},
-    "sector_rotation_date": "2026-12-22T21:55:28.048825+00:00",
+    "sector_rotation_date": "2026-12-23T13:06:10.984046+00:00",
     "watch_list": [
         "MELI"
     ],
