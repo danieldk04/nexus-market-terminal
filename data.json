@@ -4185,8 +4185,8 @@
             "ticker": "NDSN",
             "name": "Nordson Corporation",
             "buy_price": 294.98,
-            "current_price": 294.98,
-            "current_value": 337.78,
+            "current_price": 326.45,
+            "current_value": 373.82,
             "buy_date": "2026-07-30",
             "industry_group": "Industrials",
             "sector": "Industrials",
@@ -4200,14 +4200,14 @@
             "atr_stop_price": 285.8,
             "confidence_at_entry": null,
             "shares": 1.1451,
-            "pl_percent": 0.0
+            "pl_percent": 10.67
         },
         {
             "ticker": "AVY",
             "name": "Avery Dennison Corporation",
             "buy_price": 171.26,
-            "current_price": 171.26,
-            "current_value": 341.29,
+            "current_price": 176.04,
+            "current_value": 350.81,
             "buy_date": "2026-09-15",
             "industry_group": "Consumer Cyclical",
             "sector": "Consumer Cyclical",
@@ -4221,14 +4221,14 @@
             "atr_stop_price": 165.08,
             "confidence_at_entry": null,
             "shares": 1.9928,
-            "pl_percent": 0.0
+            "pl_percent": 2.79
         },
         {
             "ticker": "ECL",
             "name": "Ecolab Inc.",
             "buy_price": 280.82,
-            "current_price": 280.82,
-            "current_value": 364.17,
+            "current_price": 306.82,
+            "current_value": 397.88,
             "buy_date": "2026-10-06",
             "industry_group": "Materials",
             "sector": "Basic Materials",
@@ -4242,14 +4242,14 @@
             "atr_stop_price": 272.795,
             "confidence_at_entry": null,
             "shares": 1.2968,
-            "pl_percent": 0.0
+            "pl_percent": 9.26
         },
         {
             "ticker": "KVUE",
             "name": "Kenvue Inc.",
             "buy_price": 17.59,
-            "current_price": 17.59,
-            "current_value": 345.96,
+            "current_price": 19.31,
+            "current_value": 379.79,
             "buy_date": "2026-10-06",
             "industry_group": "Consumer Defensive",
             "sector": "Consumer Defensive",
@@ -4263,14 +4263,14 @@
             "atr_stop_price": 17.17,
             "confidence_at_entry": null,
             "shares": 19.668,
-            "pl_percent": 0.0
+            "pl_percent": 9.78
         },
         {
             "ticker": "GM",
             "name": "General Motors Company",
             "buy_price": 83.2,
-            "current_price": 83.2,
-            "current_value": 374.59,
+            "current_price": 91.67,
+            "current_value": 412.73,
             "buy_date": "2026-12-15",
             "industry_group": "Consumer Cyclical",
             "sector": "Consumer Cyclical",
@@ -4284,7 +4284,7 @@
             "atr_stop_price": 79.135,
             "confidence_at_entry": null,
             "shares": 4.5023,
-            "pl_percent": 0.0
+            "pl_percent": 10.18
         },
         {
             "ticker": "MDT",
@@ -4312,7 +4312,7 @@
             "name": "IQVIA Holdings, Inc.",
             "buy_price": 276.67,
             "current_price": 276.67,
-            "current_value": 401.47,
+            "current_value": 401.48,
             "buy_date": "2026-12-24",
             "industry_group": "Healthcare",
             "sector": "Healthcare",
@@ -4354,7 +4354,7 @@
             "name": "Allegion plc",
             "buy_price": 182.76,
             "current_price": 182.76,
-            "current_value": 362.33,
+            "current_value": 362.32,
             "buy_date": "2026-12-24",
             "industry_group": "Industrials",
             "sector": "Industrials",
@@ -4804,9 +4804,9 @@
     "portfolio": {
         "cash": 5902.4,
         "starting_capital": 10000.0,
-        "open_value": 4313.45,
-        "total_value": 10215.85,
-        "return_pct": 2.16
+        "open_value": 4464.69,
+        "total_value": 10367.09,
+        "return_pct": 3.67
     },
     "watchlist": [
         {
@@ -7546,5 +7546,6 @@
         "calendar": [],
         "reported": []
     },
-    "earnings_at": "2026-12-24T21:49:46.824731+00:00"
+    "earnings_at": "2026-12-24T21:49:46.824731+00:00",
+    "ticker_updated_at": "2026-12-25T00:07:57.056654+00:00"
 }
