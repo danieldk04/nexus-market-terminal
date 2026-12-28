@@ -650,6 +650,13 @@
   },
   "portfolio_history": [
     {
+      "date": "2026-12-28",
+      "degiro": 17453.51,
+      "tr": 14158.17,
+      "nexus": 5902.4,
+      "bux": 2511.13
+    },
+    {
       "date": "2026-12-27",
       "degiro": 17451.57,
       "tr": 14386.3,
@@ -2183,28 +2190,28 @@
     }
   ],
   "last_news": [
+    "Ook de beurs gaat vroeg aan het kerstdiner",
+    "Beursupdate: AEX hoger geopend",
+    "Voorbeurs: spanningen rond China en Cuba drukken stemming",
     "Dit is wanneer de beurs open en gesloten is aan het einde van het jaar",
-    "Aandelen zwaar onderuit op Amerikaanse beurs; 3,2 biljoen dollar aan waarde in rook opgegaan",
-    "Koers Nvidia hard omlaag op Amerikaanse beurs na spionnen-affaire van ceo",
-    "AI-onrust biedt vooral kansen voor deze aandelen",
-    "Aandeel Rocket Lab: Laatste nieuws, koers & grafieken | Analyses & prognoses | NASDAQ",
-    "Koers AI-bedrijf Anthropic meteen door het dak: aandeel opent 34 procent hoger",
-    "De Nederlandse beurs doet het dit jaar tot nu toe het beste in Europa. Blijft dat zo?",
-    "Koers van AI-bedrijf Anthropic meteen door het dak: aandeel opent 34 procent hoger"
+    "Slotcall: stille beurs, hogere beurs",
+    "AEX-index verder omhoog na verlenging handelsbestand VS en China",
+    "AEX hoger geopend",
+    "Groene start AEX in aanloop naar Kerstmis"
   ],
   "tr_summary": {
-    "total": 14386.3,
-    "total_pl_pct": -8.71,
+    "total": 14158.17,
+    "total_pl_pct": -10.16,
     "total_invested": 15759.38,
     "interest_total": 0.0,
     "positions": [
       {
         "name": "Bitcoin",
-        "value": 6187.17,
-        "price": 46615.3789,
-        "pl_pct": -22.87,
-        "pl_eur": -1835.06,
-        "weight": 43.0
+        "value": 5959.03,
+        "price": 44896.5391,
+        "pl_pct": -25.72,
+        "pl_eur": -2063.2,
+        "weight": 42.1
       },
       {
         "name": "TDIV (Dev Div Leaders)",
@@ -2212,7 +2219,7 @@
         "price": 56.65,
         "pl_pct": 5.75,
         "pl_eur": 159.48,
-        "weight": 20.4
+        "weight": 20.7
       },
       {
         "name": "VWCE (All-World Acc)",
@@ -2220,7 +2227,7 @@
         "price": 170.36,
         "pl_pct": 5.63,
         "pl_eur": 140.68,
-        "weight": 18.3
+        "weight": 18.6
       },
       {
         "name": "CSP1 (S&P 500 EUR)",
@@ -2228,7 +2235,7 @@
         "price": 137.3995,
         "pl_pct": 7.46,
         "pl_eur": 169.06,
-        "weight": 16.9
+        "weight": 17.2
       },
       {
         "name": "VHYL (High Div Yield)",
@@ -2236,15 +2243,15 @@
         "price": 83.573,
         "pl_pct": -3.62,
         "pl_eur": -7.24,
-        "weight": 1.3
+        "weight": 1.4
       }
     ]
   },
-  "dashboard_updated": "2026-12-27T14:32:53.225672+00:00",
+  "dashboard_updated": "2026-12-28T08:01:03.302841+00:00",
   "degiro_summary": {
-    "total": 17451.57,
+    "total": 17453.51,
     "total_pl_pct": 41.94,
-    "total_invested": 12295.31,
+    "total_invested": 12296.18,
     "positions": [
       {
         "name": "VWRL.AS",
@@ -2281,11 +2288,11 @@
       },
       {
         "name": "V",
-        "value": 835.97,
+        "value": 837.91,
         "pl_pct": 121.54,
-        "pl_eur": 458.63,
+        "pl_eur": 459.7,
         "div_yield": 0.007,
-        "annual_div_eur": 5.85,
+        "annual_div_eur": 5.87,
         "first_buy_date": null,
         "sector": "Financial Services",
         "weight": 4.8
@@ -2311,18 +2318,18 @@
     }
   ],
   "bux_summary": {
-    "total": 2505.32,
-    "total_pl_pct": -14.7,
+    "total": 2511.13,
+    "total_pl_pct": -14.5,
     "total_invested": 2937.06,
     "interest_total": 0,
     "positions": [
       {
         "name": "TSLA.DE",
         "ticker": "TSLA.DE",
-        "value": 2214.96,
-        "price": 367.64,
-        "pl_pct": -8.59,
-        "pl_eur": -208.11,
+        "value": 2220.1,
+        "price": 368.49,
+        "pl_pct": -8.38,
+        "pl_eur": -202.97,
         "div_yield": null,
         "annual_div_eur": null,
         "first_buy_date": null,
@@ -2332,12 +2339,12 @@
       {
         "name": "PEP",
         "ticker": "PEP",
-        "value": 265.19,
-        "price": 132.6,
-        "pl_pct": -19.92,
-        "pl_eur": -65.95,
+        "value": 265.81,
+        "price": 132.9,
+        "pl_pct": -19.73,
+        "pl_eur": -65.33,
         "div_yield": 0.0417,
-        "annual_div_eur": 11.06,
+        "annual_div_eur": 11.08,
         "first_buy_date": null,
         "sector": "Consumer Defensive",
         "weight": 10.6
@@ -2345,10 +2352,10 @@
       {
         "name": "ENPH",
         "ticker": "ENPH",
-        "value": 20.33,
-        "price": 20.33,
-        "pl_pct": -88.68,
-        "pl_eur": -159.24,
+        "value": 20.38,
+        "price": 20.38,
+        "pl_pct": -88.65,
+        "pl_eur": -159.19,
         "div_yield": null,
         "annual_div_eur": null,
         "first_buy_date": null,
@@ -3646,7 +3653,7 @@
     },
     {
       "date": "2026-12",
-      "value": 34343.19
+      "value": 34122.81
     }
   ],
   "first_buy_dates_by_isin": {
