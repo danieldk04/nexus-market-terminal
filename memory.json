@@ -592,7 +592,7 @@
     "initialized_at": "2026-04-04T00:00:00+00:00",
     "version": "nexus-v2",
     "post_mortem": {
-        "analysis": "# POST-MORTEM RAPPORT \u2013 AUTONOME BELEGGINGSBOT\n\n## 1. PATROON\n**ATR-stop triggering vlak boven inkoopniveaus**: 6 van 6 recente verliezen activeren stop-loss binnen 0,5-3% van entry. Dit suggereert herhaalde entries in volatiele periodes of volatiliteit onderschatting. Win rate van 23,8% is kritiek laag.\n\n## 2. ROOT CAUSE\n**Timing-falen, niet scorelogica**: \n- Entry-signaal en ATR-stop liggen te dicht elkaar (ATR-berekening te conservatief)\n- Consumer Defensive 10x verlies vs. 4x winst = sector-inherent misalignment met strategie\n- Herhaalde verliezen (MO 2x, ADBE/CF/NEM/GILD \u22652x) \u2192 geen effectieve exclusie-mechanisme\n\n## 3. AANPASSINGEN\n1. **ATR-multiplicator verhogen** (bijv. 2,0 \u2192 2,5) om whipsaws te voorkomen en winnaars meer ruimte te geven\n2. **Sector-blacklist implementeren**: Consumer Defensive temporair uitsluiten; Tech & AI selectiever (max 15% portfolio)\n\n## 4. SECTOR BIAS\n- **Mijden**: Consumer Defensive (10:4 verlies-win ratio, structureel zwak)\n- **Gunstiger**: Consumer Cyclical en Financials (indien selectief)\n\n**Aanbeveling**: Stop bot totdat ATR-calibratie en entry-filters zijn herzien.",
+        "analysis": "# POST-MORTEM: AUTONOME BELEGGINGSBOT\n\n## 1. PATROON\n**23.8% win rate is onhoudbaar.** Dominant patroon: excessieve verliezen in Consumer Defensive (10 verlies- vs. 4 winposities; netto -6). Stop-loss triggers liggen extreem dicht bij entry-punten (MAS: $0.97 spread, ALLE: $1.08 spread). Dit suggereert systemische ruis in entry-timing, niet volatiliteitsmanagement.\n\n## 2. ROOT CAUSE\n**Timing-falen, niet volatiliteit.** ATR-stops werken pas als positie correct inleidt. Herhaalde verliezers (ADBE, CF, MO, GILD) wijzen op fundamenteel flawed screening. Win-sequenties zijn trailing-stop-driven (+9-10%), niet entry-driven. Bot selecteert in noise, niet trend.\n\n## 3. AANBEVELINGEN\n- **Minimum holding-periode:** Dwing 2-3 dagen voordat stop activeert. Huidige 0-1 dag triggers zijn liquiditeit-ruisjes.\n- **Sector-embargo:** Ban Consumer Defensive permanent (10:4 verlies-ratio). Herbaal kapital naar High-Conviction setups in Consumer Cyclical (minder volatiel, betere ratio).\n\n## 4. SECTOR BIAS\n**Mijden:** Consumer Defensive (-6 netto).  \n**Zwaarder:** Consumer Cyclical (+0 netto, maar minder verlies-frequentie).  \n**Review:** Tech & AI (9 verliezen) \u2014 onderliggende signal broken.\n\n**Conclusie:** Upgrade scoring-engine voordat redeployment.",
         "win_rate": 23.8,
         "worst_sectors": [
             [
@@ -646,7 +646,7 @@
             "Energy": -1.5,
             "Consumer Cyclical": 0.8999999999999999
         },
-        "run_at": "2026-12-29T00:57:54.168964+00:00"
+        "run_at": "2026-12-29T14:25:51.423557+00:00"
     },
     "portfolio_history": [
         {
@@ -3345,20 +3345,27 @@
         {
             "date": "2026-12-29",
             "macro_snapshot": {
-                "vix": 15.43,
-                "treasury_10y": 5.04
+                "vix": 15.69,
+                "treasury_10y": 5.06
             },
             "candidates": [
                 {
                     "ticker": "MDT",
                     "price": 93.56,
-                    "score": 4.41,
+                    "score": 4.42,
                     "recommended_action": "watch",
                     "conviction": null
                 },
                 {
                     "ticker": "ABBV",
                     "price": 293.21,
+                    "score": 4.3,
+                    "recommended_action": "avoid",
+                    "conviction": null
+                },
+                {
+                    "ticker": "GM",
+                    "price": 90.83,
                     "score": 4.3,
                     "recommended_action": "avoid",
                     "conviction": null
@@ -3394,7 +3401,7 @@
                 {
                     "ticker": "BXP",
                     "price": 64.28,
-                    "score": 4.27,
+                    "score": 4.26,
                     "recommended_action": "watch",
                     "conviction": null
                 },
@@ -3410,13 +3417,6 @@
                     "price": 234.9,
                     "score": 4.25,
                     "recommended_action": "watch",
-                    "conviction": null
-                },
-                {
-                    "ticker": "GE",
-                    "price": 359.23,
-                    "score": 4.22,
-                    "recommended_action": "avoid",
                     "conviction": null
                 }
             ]
@@ -3733,7 +3733,7 @@
         "Materials": -3.0
     },
     "sector_rotation_adj": {},
-    "sector_rotation_date": "2026-12-29T00:57:47.690910+00:00",
+    "sector_rotation_date": "2026-12-29T14:25:44.622544+00:00",
     "watch_list": [
         "MELI"
     ],
