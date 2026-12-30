@@ -592,7 +592,7 @@
     "initialized_at": "2026-04-04T00:00:00+00:00",
     "version": "nexus-v2",
     "post_mortem": {
-        "analysis": "# POST-MORTEM RAPPORT \u2013 AUTONOME BELEGGINGSBOT\n\n## 1. PATROON\n**Kritiek:** 23,8% win rate is ondermaats. Dominante fout: Bot triggert stops op marginale ATR-overschrijdingen (MAS: $0,97, ALLE: $1,08, EL: $3,18). Deze \"noise-driven\" exits kosten systematisch winst. Herhaalde verliezen (ADBE, CF, MO) duiden op onvoldoende selectie-discipline.\n\n## 2. ROOT CAUSE\n**Timing-falen, niet scoring.** ATR-stops zijn te strak gekalibreerd voor huidige volatiliteit. Win-trades (EBAY +10,2%, KO +9,2%) gebruiken trailing-stops met grotere buffers \u2013 deze logica ontbreekt bij verlies-trades. Asymmetrisch risicobeheer.\n\n## 3. CONCRETE AANPASSINGEN\n- **A)** ATR-multiplier verhogen van huidige ~1,0x naar 1,5x\u20132,0x. Ruimte geven voor intra-day noise.\n- **B)** Herhaalde verliezen (lijst van 11) op blacklist plaatsen; minimaal 90 dagen uitsluiten.\n\n## 4. SECTOR-BIAS\n**Te mijden:** Consumer Defensive (10 verliezen vs. 4 wins). Tech & AI (9x verlies). **Zwaardere weging:** Industrials en Consumer Cyclical herijken \u2013 selectiviteit verbeteren.\n\n**Advies:** Stop-loss framework compleet herzien. Huidige aanpak is te reactief.",
+        "analysis": "# POST-MORTEM RISICOBanalyse Autonome Beleggingsbot\n\n## 1. PATROON\n**ATR-stop triggering vlak boven entry** (MAS: $82.60\u2192$83.57, ALLE: $178.79\u2192$179.87). Bot wordt herhaald afgestopt op kleine volatiliteit-schommelingen, typisch 1-2% onder entry. Dit duidt op *oversensitive stop-loss calibratie*.\n\n## 2. ROOT CAUSE\n- Win rate 23.8% is catastrofaal (verwacht >40% voor viable strategie)\n- ATR-multiplier waarschijnlijk te laag gesteld (zeer nauwe stops)\n- **Timing fout**: Bot koopt dicht bij resistance; exit trigger komt binnen 1-2 handelsdagen\n- Geen momentum-filter: positie opent zonder technische bevestiging\n\n## 3. AANBEVELINGEN\n1. **ATR-multiplier van 1.5x \u2192 2.5x verhogen** \u2192 bredere stops, minder whipsaws\n2. **Entry-filter toevoegen**: enkel posities openen als prijs >20d MA; sluit contratrends\n\n## 4. SECTOR BIAS\n- **Mijden**: Consumer Defensive (10 verliezen vs 4 wins) \u2013 ondermaatse selectie\n- **Tech & AI (9 verlies)**: volatiel; momentum-selectie faalt\n- **Zwaardere weging**: Financials (gelijk aantal wins/verlies) \u2013 meest stabiel\n\n**Urgentie**: Backtest aanpassingen v\u00f3\u00f3r re-deployment.",
         "win_rate": 23.8,
         "worst_sectors": [
             [
@@ -646,7 +646,7 @@
             "Energy": -1.5,
             "Consumer Cyclical": 0.8999999999999999
         },
-        "run_at": "2026-12-29T22:42:46.171601+00:00"
+        "run_at": "2026-12-30T13:36:32.831436+00:00"
     },
     "portfolio_history": [
         {
@@ -3740,7 +3740,7 @@
         "Materials": -2.8
     },
     "sector_rotation_adj": {},
-    "sector_rotation_date": "2026-12-29T22:42:39.671358+00:00",
+    "sector_rotation_date": "2026-12-30T13:36:26.490400+00:00",
     "watch_list": [
         "MELI"
     ],
